@@ -1,9 +1,9 @@
-## Standup/Standdown
+- Standup/Standdown
 
-## Sprint Retrospective
+- Sprint Retrospective
 
-## Sprint Review
+- Sprint Review
 
-## Sprint Planning
+- Sprint Planning
 
-## Sprint Refinement
+- Sprint Refinement
