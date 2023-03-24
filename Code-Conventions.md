@@ -6,7 +6,7 @@
 - Tentaire Operator: wanneer u een variabele heeft waarvan de waarde wordt bepaald door een 1-voorwaarde if else-verklaring, overweeg dan om een ​​ternaire operator te gebruiken: ![TentaireOperator](https://i.gyazo.com/da4426cbef1b89f44641021d37016404.png)
 - Variabels zijn altijd private tenzij een andere class de variabel moet kunnen gebruiken, in dat geval moeten er properties voor de variabel gemaakt worden.
 - Een functie is alleen “public” als een andere class de functie moet kunnen gebruiken.
-- iets over protected / overerving
+- Inheritance: 
 
 ### Code name conventions:
 - Class namen zijn PascalCase.
