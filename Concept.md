@@ -1,3 +1,5 @@
+## In het kort:
+
 In het algemeen zal het spel een simulatie zijn van een dag bij de gemeente Amsterdam, waarbij de speler door obstakels moet navigeren en keuzes moet maken die hun score beïnvloeden. Het spel wordt zo ontworpen dat het boeiend en uitdagend is, terwijl het de spelers ook een kans biedt om te leren over online veiligheid en het vermijden van oplichting.
 
 ## Functioneel Design:
