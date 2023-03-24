@@ -21,7 +21,7 @@
 - Vermijd “ambiguous” class namen zoals  “Data”, “Impl”, “I” (word wel is gebruikt om een interface aan te geven). Streef naar namen die concreet kunnen aangeven waar de class voor functioneert.
 - Commenten is niet verplicht maar wel aangeraden voor complexere code (bijvoorbeeld rekensommen)
 - Het gebruik van attributen: Bij het gebruik van een variables waar je meerdere attributen hebt zoals: [SerializableField, Tooltip, HideInInspector] kan je deze op één line zetten. 
-![Attributes](https://gyazo.com/4f2b6f42e20562aadca9910111bc056e)
+![Attributes](https://i.gyazo.com/4f2b6f42e20562aadca9910111bc056e.png)
 
 ### User story conventions:
 - Iedere user story word aangegeven als “As a player, …”, “As a developer, …”
