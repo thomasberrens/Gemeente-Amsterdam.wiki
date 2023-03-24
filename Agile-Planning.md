@@ -1,5 +1,8 @@
 # Trello
 
+We gebruiken [Trello](https://trello.com/b/I5btxegt/gemeente-amsterdam) als Agile Planning tool. Hier hebben we userstories en tasks.
+Hoe we dit gebruiken zal hieronder beschreven worden.
+
 ## User story conventions:
 - Iedere user story word aangegeven als “As a player, …”, “As a developer, …”.
 - Iedere user story heeft een criteria van wat de user story moet bevatten (je mag dit ook zien als subtasks).
