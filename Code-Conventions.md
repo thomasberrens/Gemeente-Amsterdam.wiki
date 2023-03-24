@@ -1,10 +1,14 @@
 ### Code conventions:
+- DRY (Don't Repeat Yourself):
+- KISS (Keep It Simple, Stupid):
+- Open Closed Principal:
+- Single Responsability:
+- Tentaire Operator: wanneer u een variabele heeft waarvan de waarde wordt bepaald door een 1-voorwaarde if else-verklaring, overweeg dan om een ​​ternaire operator te gebruiken:
+- Het gebruik van attributen: Bij het gebruik van een variables waar je meerdere attributen hebt zoals: [SerializableField, Tooltip, HideInInspector] kan je deze op een line zetten. 
 
 - Variabels zijn altijd private tenzij een andere class de variabel moet kunnen gebruiken, in dat geval moeten er properties voor de variabel gemaakt worden.
-
 - Een functie is alleen “public” als een andere class de functie moet kunnen gebruiken.
-
-
+- iets over protected / overerving
 
 ### Code name conventions:
 - Class namen zijn PascalCase.
