@@ -2,7 +2,7 @@
 - DRY (Don't Repeat Yourself):
 - KISS (Keep It Simple, Stupid):
 - Open Closed Principal:
-- Single Responsability:
+- Single Responsibility:
 - Tentaire Operator: wanneer u een variabele heeft waarvan de waarde wordt bepaald door een 1-voorwaarde if else-verklaring, overweeg dan om een ​​ternaire operator te gebruiken:
 - Het gebruik van attributen: Bij het gebruik van een variables waar je meerdere attributen hebt zoals: [SerializableField, Tooltip, HideInInspector] kan je deze op een line zetten. 
 
