@@ -4,8 +4,6 @@
 - Open Closed Principal:
 - Single Responsibility:
 - Tentaire Operator: wanneer u een variabele heeft waarvan de waarde wordt bepaald door een 1-voorwaarde if else-verklaring, overweeg dan om een ​​ternaire operator te gebruiken:
-- Het gebruik van attributen: Bij het gebruik van een variables waar je meerdere attributen hebt zoals: [SerializableField, Tooltip, HideInInspector] kan je deze op één line zetten. 
-
 - Variabels zijn altijd private tenzij een andere class de variabel moet kunnen gebruiken, in dat geval moeten er properties voor de variabel gemaakt worden.
 - Een functie is alleen “public” als een andere class de functie moet kunnen gebruiken.
 - iets over protected / overerving
@@ -22,6 +20,8 @@
 ![PascalCase](https://i.gyazo.com/f28cd28f44257dcab156124fe6cc63d5.png)
 - Vermijd “ambiguous” class namen zoals  “Data”, “Impl”, “I” (word wel is gebruikt om een interface aan te geven). Streef naar namen die concreet kunnen aangeven waar de class voor functioneert.
 - Commenten is niet verplicht maar wel aangeraden voor complexere code (bijvoorbeeld rekensommen)
+- Het gebruik van attributen: Bij het gebruik van een variables waar je meerdere attributen hebt zoals: [SerializableField, Tooltip, HideInInspector] kan je deze op één line zetten. 
+![Attributes](https://gyazo.com/4f2b6f42e20562aadca9910111bc056e)
 
 ### User story conventions:
 - Iedere user story word aangegeven als “As a player, …”, “As a developer, …”
