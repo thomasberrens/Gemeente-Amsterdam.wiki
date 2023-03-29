@@ -13,13 +13,13 @@ Het spel begint met een korte introductie. Op en rondom je werk zal je verschill
 
 - Obstakels: De speler zal gedurende de dag verschillende obstakels tegenkomen, zoals:
 
-a. Valse e-mails: De speler ontvangt valse e-mails die van legitieme bronnen afkomstig lijken te zijn, maar in werkelijkheid oplichterij zijn. De speler moet deze e-mails herkennen en vermijden.
+   a. Valse e-mails: De speler ontvangt valse e-mails die van legitieme bronnen afkomstig lijken te zijn, maar in werkelijkheid oplichterij zijn. De speler moet deze e-mails herkennen en vermijden.
 
-b. Social Engineering: De speler kan worden benaderd door personen die proberen toegang te krijgen tot beveiligde gebieden of informatie door middel van social engineering tactieken. De speler moet deze pogingen herkennen en vermijden.
+   b. Social Engineering: De speler kan worden benaderd door personen die proberen toegang te krijgen tot beveiligde gebieden of informatie door middel van social engineering tactieken. De speler moet deze pogingen herkennen en vermijden.
 
-c. Valse oproepen: De speler kan valse oproepen ontvangen van oplichters die zich voordoen als vertegenwoordigers van legitieme organisaties. De speler moet deze oproepen herkennen en vermijden.
+   c. Valse oproepen: De speler kan valse oproepen ontvangen van oplichters die zich voordoen als vertegenwoordigers van legitieme organisaties. De speler moet deze oproepen herkennen en vermijden.
 
-d. Oplichters: De speler kan benaderd worden door oplichters die hem valse producten of diensten proberen te verkopen. De speler moet deze zwendel herkennen en vermijden.
+   d. Oplichters: De speler kan benaderd worden door oplichters die hem valse producten of diensten proberen te verkopen. De speler moet deze zwendel herkennen en vermijden.
 
 - Keuzes: De speler moet tijdens het spel keuzes maken die zijn score beïnvloeden. De speler moet bijvoorbeeld kiezen of hij een verdachte e-mail opent of niet. Deze keuzes zijn van invloed op de totale score van de speler.
 
