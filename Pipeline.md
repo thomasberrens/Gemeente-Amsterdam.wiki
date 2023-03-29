@@ -12,3 +12,5 @@
 ## Art opleveren
 
 ## Implementeren
+- Iedere developer kan features implementeren in de develop branch, maar er moet er maar een tegelijkertijd in develop implementeren.
+- De art van artists kan ook door elke developer geïmplementeerd worden. In samenwerking met de artists word goed afgesteld of alles klopt.
