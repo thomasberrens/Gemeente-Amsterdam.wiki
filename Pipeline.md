@@ -12,8 +12,8 @@ US - 1: As a player, I want to be presented with a variety of cybersecurity scen
 - Als een developer of artist aan de TODO werkt voegt diegene zichzelf toe als "Lid" aan de TODO.
 
 Voorbeeld TO-DO:
-1.1: Create a "Piggybacking" scenario.
-1.2: Create a "Phishing mail" scenario.
+- 1.1: Create a "Piggybacking" scenario.
+- 1.2: Create a "Phishing mail" scenario.
 
 ### Trello Workflow
 - Als je aan een userstory gaat werken, maak je er een TODO voor aan mits die nog niet bestaat.
