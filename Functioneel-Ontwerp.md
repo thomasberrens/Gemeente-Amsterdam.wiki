@@ -1,17 +1,17 @@
 ## In het kort:
 
-In het algemeen zal het spel een simulatie zijn van een dag werken bij de gemeente Amsterdam, waarbij de speler verschillende interacties krijgt en keuzes moet maken die hun score beïnvloeden. 
-Het spel begint krijg je een korte introductie. Op en rond je werk krijg je verschillende interacties wat bestaat uit valse e-mails, social engineering, valse telefoontjes, oplichters, etc. Hieruit wordt je voortgang bijgehouden met welke opties/keuzes je hebt gekozen. Als speler wil je zo weinig mogelijk fouten maken. Als je werkdag erop zit krijg je een uitslag van je score met hoeveel fouten je hebt gemaakt en hoeveel goed. Het spel leert over online veiligheid en het hoe je bepaalde cybersecurity scenario's kan vermijden binnen een bedrijf of instantie. 
+In het algemeen zal het spel een simulatie zijn van een dag werken bij de gemeente Amsterdam, waarbij de speler in aanraking komt met verschillende interacties en keuzes moet maken die hun score beïnvloeden. 
+Het spel begint met een korte introductie. Op en rondom je werk zal je verschillende interacties krijgen wat bestaat uit valse e-mails, social engineering, valse telefoontjes, oplichters, etc. Hieruit wordt je voortgang bijgehouden met welke opties/keuzes je hebt gekozen. Als speler wil je zo weinig mogelijk fouten maken. Als je werkdag erop zit krijg je een uitslag van je score met hoeveel fouten je hebt gemaakt en hoeveel goed. Het spel leert over online veiligheid en hoe je bepaalde cybersecurity scenario's kan vermijden binnen een bedrijf of instantie. 
 
 ## Functioneel Design:
 
-Startscherm: Het spel begint met een startscherm waar de speler de moeilijkheidsgraad kan selecteren, zijn personage kan kiezen en enkele basisinstructies over het spel krijgt.
+- Startscherm: Het spel begint met een startscherm waar de speler het spel kan starten, bepaalde settings kan aanpassen en de credits kan bekijken.
 
-De werkdag: De speler krijgt een gesimuleerde dag bij de gemeente Amsterdam voorgeschoteld waarin hij verschillende taken aan zijn bureau moet voltooien. De speler moet door obstakels navigeren zoals valse e-mails, social engineering, valse telefoontjes, oplichters, enz.
+- De werkdag: De speler krijgt een gesimuleerde dag bij de gemeente Amsterdam voorgeschoteld waarin hij verschillende taken aan zijn bureau moet voltooien. De speler moet door obstakels navigeren zoals valse e-mails, social engineering, valse telefoontjes, oplichters, enz.
 
-Score systeem: Het spel zal de voortgang van de speler bijhouden via een scoresysteem dat het vermogen van de speler meet om taken te voltooien en obstakels te vermijden. De score wordt gebaseerd op het aantal fouten dat de speler maakt.
+- Score systeem: Het spel zal de voortgang van de speler bijhouden via een scoresysteem dat het vermogen van de speler meet om taken te voltooien en obstakels te vermijden. De score wordt gebaseerd op het aantal fouten dat de speler maakt.
 
-Obstakels: De speler zal gedurende de dag verschillende obstakels tegenkomen, zoals:
+- Obstakels: De speler zal gedurende de dag verschillende obstakels tegenkomen, zoals:
 
 a. Valse e-mails: De speler ontvangt valse e-mails die van legitieme bronnen afkomstig lijken te zijn, maar in werkelijkheid oplichterij zijn. De speler moet deze e-mails herkennen en vermijden.
 
@@ -21,6 +21,6 @@ c. Valse oproepen: De speler kan valse oproepen ontvangen van oplichters die zic
 
 d. Oplichters: De speler kan benaderd worden door oplichters die hem valse producten of diensten proberen te verkopen. De speler moet deze zwendel herkennen en vermijden.
 
-Keuzes: De speler moet tijdens het spel keuzes maken die zijn score beïnvloeden. De speler moet bijvoorbeeld kiezen of hij een verdachte e-mail opent of niet. Deze keuzes zijn van invloed op de totale score van de speler.
+- Keuzes: De speler moet tijdens het spel keuzes maken die zijn score beïnvloeden. De speler moet bijvoorbeeld kiezen of hij een verdachte e-mail opent of niet. Deze keuzes zijn van invloed op de totale score van de speler.
 
-Scherm met resultaten: Aan het einde van het spel krijgt de speler een resultatenscherm te zien dat zijn score weergeeft en eventuele fouten van de dag aangeeft. De speler kan dan opnieuw spelen en proberen zijn score te verbeteren.
+- Scherm met resultaten: Aan het einde van het spel krijgt de speler een resultatenscherm te zien dat zijn score weergeeft en eventuele fouten van de dag aangeeft. De speler kan dan opnieuw spelen en proberen zijn score te verbeteren.
