@@ -8,11 +8,16 @@
 - Iedere user story heeft een “Author” nodig in de beschrijving (degene die de userstory heeft aangemaakt of zal oppakken).
 
 ### Trello Workflow
+- Als je aan een nieuwe to-do wilt werken, maak je er een gebaseerd op een bestaande userstory, anders maak je een nieuwe userstory.
+- Zodra je een to-do hebt gemaakt gebaseerd op een userstory, dan zet je de to-do op "Doing" door hem naar die tab te slepen.
+- Als je de issue af hebt verplaats je hem van "Doing" naar "Ready To Review". Hier gaat een andere artists of developer die je werkt na checked.
+- Als die issue dan nog niet compleet is of er moeten nog een aantal dingen worden aangepast verplaats je de to-do weer naar "Doing". Daarna verplaats je de to-do weer naar "Ready To Review" net zolang tot het goed is.
+- Pas als alles geïmplementeerd is in develop met art dan verplaats je de to-do naar "Done".
 
-## Art opleveren
+### Art opleveren
 - De art moet via github opgeleverd worden in de feature branch waarvan de art behoort. 
 - Desnoods als het via github niet lukt via discord maar liever niet.
 
-## Implementeren
+### Implementeren
 - Iedere developer kan features implementeren in de develop branch, maar er moet er maar een tegelijkertijd in develop implementeren.
 - De art van artists kan ook door elke developer geïmplementeerd worden. In samenwerking met de artists word goed afgesteld of alles klopt.
