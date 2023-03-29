@@ -10,6 +10,8 @@
 ### Trello Workflow
 
 ## Art opleveren
+- De art moet via github opgeleverd worden in de feature branch waarvan de art behoort. 
+- Desnoods als het via github niet lukt via discord maar liever niet.
 
 ## Implementeren
 - Iedere developer kan features implementeren in de develop branch, maar er moet er maar een tegelijkertijd in develop implementeren.
