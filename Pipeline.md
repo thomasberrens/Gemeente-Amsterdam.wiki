@@ -4,7 +4,7 @@
 - Iedere user story word aangegeven als “US - {UID}: As a player, …”, “As a developer, …”.
 
 Voorbeeld user story:
-US - 1: As a player, I want to be presented with a variety of cybersecurity scenarios, so that I can learn about different types of hacking.
+- US - 1: As a player, I want to be presented with a variety of cybersecurity scenarios, so that I can learn about different types of hacking.
 
 ### TO-DO conventions:
 - Een TODO is een concreet omschrijving van wat er gedaan moet worden voor een userstory.
