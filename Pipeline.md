@@ -28,6 +28,11 @@
 - Audio Files worden aangegeven met de prefix: AU_{naam}.
 - Video Files worden aangegeven met de prefix: V_{naam}.
 
+### File Sharing
+- We gebruiken GitHub voor onze version controle om onze code te delen en om art op te leveren.
+- De styleguides, moodboards, schetsen, persona, mechanic sheets, one-page en mockup hebben we in onze discord om makkelijk te kunnen kiezen welke art style we gaan kiezen. De artists leveren dit ook op in teams bij het inleverdocument.
+- We hebben meerdere google drive documenten waar iedereen bij kan, deze staan ook in onze discord maar uitgewerkt staan ze op deze wiki.
+
 ### Implementeren
 - Iedere developer kan features implementeren in de develop branch, maar er moet er maar een tegelijkertijd in develop implementeren.
 - De art van artists kan ook door elke developer geïmplementeerd worden. In samenwerking met de artists word goed afgesteld of alles klopt.
