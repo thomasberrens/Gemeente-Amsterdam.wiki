@@ -1,5 +1,7 @@
 Welcome to the Gemeente-Amsterdam wiki!
 
+## Inhoudsopgave
+
 [Agile-Planning](https://github.com/thomasberrens/Gemeente-Amsterdam/wiki/Agile-Planning)
 
 [Code-Conventions](https://github.com/thomasberrens/Gemeente-Amsterdam/wiki/Code-Conventions)
