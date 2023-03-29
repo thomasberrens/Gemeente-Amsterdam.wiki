@@ -1,5 +1,3 @@
-## Trello (werkplanning)
-
 ### User story conventions:
 - Iedere user story word aangegeven als “As a player, …”, “As a developer, …”.
 - Iedere user story heeft een criteria van wat de user story moet bevatten (je mag dit ook zien als subtasks).
