@@ -1,6 +1,8 @@
 ## In het kort:
 
-In het algemeen zal het spel een simulatie zijn van een dag bij de gemeente Amsterdam, waarbij de speler door obstakels moet navigeren en keuzes moet maken die hun score beïnvloeden. Het spel wordt zo ontworpen dat het boeiend en uitdagend is, terwijl het de spelers ook een kans biedt om te leren over online veiligheid en het vermijden van oplichting.
+In het algemeen zal het spel een simulatie zijn van een dag werken bij de gemeente Amsterdam, waarbij de speler interacties en keuzes moet maken die zijn score beïnvloeden. 
+Het spel begint met een startscherm waar de speler het spel kan starten, zodra het spel begint krijg je een korte introductie, je wilt als speler naar je kantoor om je dag te beginnen en te werken totdat je klaar bent met de werkdag. voordat je bij je kantoor bent krijg je al interacties wat bestaat uit valse e-mails, social engineering, valse telefoontjes, oplichters, etc, de interacties krijg je inderdaad ook tijdens de werkdag achter je kantoor. Hieruit wordt je voortgang bijgehouden met welke opties/keuzes je kiest en je wilt als speler zo weinig mogelijk fouten maken. Als je werkdag erop zit krijg je een uitslag van je score met hoeveel fouten je hebt gemaakt en hoeveel goed. Het spel biedt om te leren over online veiligheid en het vermijden van oplichting binnen een bedrijf. 
+
 
 ## Functioneel Design:
 
@@ -23,5 +25,3 @@ d. Oplichters: De speler kan benaderd worden door oplichters die hem valse produ
 Keuzes: De speler moet tijdens het spel keuzes maken die zijn score beïnvloeden. De speler moet bijvoorbeeld kiezen of hij een verdachte e-mail opent of niet. Deze keuzes zijn van invloed op de totale score van de speler.
 
 Scherm met resultaten: Aan het einde van het spel krijgt de speler een resultatenscherm te zien dat zijn score weergeeft en eventuele fouten van de dag aangeeft. De speler kan dan opnieuw spelen en proberen zijn score te verbeteren.
-
-Feedbacksysteem: Het spel bevat een feedbacksysteem waar spelers feedback kunnen geven over hun ervaring en verbeteringen aan het spel kunnen voorstellen. Deze feedback zal worden gebruikt om het spel te verbeteren en aantrekkelijker te maken voor toekomstige spelers.
