@@ -16,9 +16,19 @@
 
 ### Art opleveren
 - De art moet via github opgeleverd worden in de feature branch waarvan de art behoort. 
-- Assets moeten opgeleverd worden in PNG
-- Animaties moeten opgeleverd worden als mp4 of als het kleine animaties zijn 2D sprite animation. 
+- Assets moeten opgeleverd worden in .png file (Portable Network Graphics).
+- De standaard resolutie om aan te houden is 1920 x 1080.
+- Animaties moeten opgeleverd worden als mp4 of als het kleine animaties zijn 2D sprite animation.
 
+### Benaming assets
+- Characters worden aangegeven met de prefix: CH_{naam}.
+- Backgrounds worden aangegeven met de prefix: BG_{naam}.
+- Textures worden aangegeven met de prefix: T_{naam}.
+- Materials worden aangegeven met de prefix: M_{naam}.
+- Animation Clips worden aangegeven met de prefix: A_{naam}.
+- UI elements worden aangegeven met de prefix: UI_{naam}.
+- Audio Files worden aangegeven met de prefix: AU_{naam}.
+- Video Files worden aangegeven met de prefix: V_{naam}.
 
 ### Implementeren
 - Iedere developer kan features implementeren in de develop branch, maar er moet er maar een tegelijkertijd in develop implementeren.
