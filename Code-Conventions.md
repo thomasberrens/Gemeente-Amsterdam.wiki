@@ -57,16 +57,3 @@ class Snake {
 - Commenten is niet verplicht maar wel aangeraden voor complexere code (bijvoorbeeld rekensommen)
 - Het gebruik van attributen: Bij het gebruik van een variables waar je meerdere attributen hebt zoals: [SerializableField, Tooltip, HideInInspector] kan je deze op één line zetten. 
 ![Attributes](https://i.gyazo.com/4f2b6f42e20562aadca9910111bc056e.png)
-
-### User story conventions:
-- Iedere user story word aangegeven als “As a player, …”, “As a developer, …”
-- Iedere user story heeft een criteria van wat de user story moet bevatten (je mag dit ook zien als subtasks)
-- Een user story heeft een label die de prioriteit aangeeft.
-- Als een user story “geblocked” wordt door een andere user story / subtask word dat in de beschrijving aangegeven als “BLOCKED BY: {user story}”
-- Iedere user story heeft een “Author” nodig in de beschrijving (degene die de userstory heeft aangemaakt of zal oppakken)
-
-### Git conventions:
-- Een branch wordt aangegeven als “feature/userStoryName{-extension}”. {-extension} is optioneel en de {, } moet worden weggehaald.
-- Als er aan een user story gewerkt gaat worden wordt er een branch voor aangemaakt.
-- Branches worden gemerged met de main branch als het voldoet aan de "[Definition of Done](https://github.com/thomasberrens/Gemeente-Amsterdam/wiki/Definition-Of-Done#definition-of-done)"
-- Iedere branch wordt gechecked dmv een pull request voordat het naar de main branch gaat, de pull request wordt altijd gedaan door een andere developer.
