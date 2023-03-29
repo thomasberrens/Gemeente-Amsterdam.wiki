@@ -1,12 +1,16 @@
 ### User story conventions:
-- Iedere user story word aangegeven als “As a player, …”, “As a developer, …”.
-- Iedere user story heeft een criteria van wat de user story moet bevatten (je mag dit ook zien als subtasks).
-- Een user story heeft een label die de prioriteit aangeeft.
 - Als een user story “geblocked” wordt door een andere user story / subtask word dat in de beschrijving aangegeven als “BLOCKED BY: {user story}”.
-- Iedere user story heeft een “Author” nodig in de beschrijving (degene die de userstory heeft aangemaakt of zal oppakken).
+- Iedere user story heeft een UID (Unique Identifier), de UID word gebruikt om TODOs aan te geven.
+- Iedere user story word aangegeven als “US - {UID}: As a player, …”, “As a developer, …”.
+
+Voorbeeld user story:
+US - 1: As a player, I want to be presented with a variety of cybersecurity scenarios, so that I can learn about different types of hacking.
+
+### TO-DO conventions:
+- Een TODO word aangegeven als {UID}.
 
 ### Trello Workflow
-- Als je aan een nieuwe to-do wilt werken, maak je er een gebaseerd op een bestaande userstory, anders maak je een nieuwe userstory.
+- Als je aan een nieuwe to-do wilt werken, maak je er een gebaseerd op een bestaande userstory.
 - Zodra je een to-do hebt gemaakt gebaseerd op een userstory, dan zet je de to-do op "Doing" door hem naar die tab te slepen.
 - Als je de issue af hebt verplaats je hem van "Doing" naar "Ready To Review". Hier gaat een andere artists of developer die je werkt na checked.
 - Als die issue dan nog niet compleet is of er moeten nog een aantal dingen worden aangepast verplaats je de to-do weer naar "Doing". Daarna verplaats je de to-do weer naar "Ready To Review" net zolang tot het goed is.
