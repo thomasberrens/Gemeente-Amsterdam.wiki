@@ -1,8 +1,8 @@
 ### Code conventions:
-- DRY (Don't Repeat Yourself):
-- KISS (Keep It Simple, Stupid):
-- Open Closed Principal:
-- Single Responsibility:
+- DRY (Don't Repeat Yourself). Code moet herhaalbaar geschreven worden.
+- KISS (Keep It Simple, Stupid). Maak je code niet te ingewikkeld.
+- Open Closed Principal. Code zou open moeten zijn voor uitbreiding, maar gesloten voor verandering. 
+- Single Responsibility: Dit houdt in dat een klasse of functie slechts één duidelijke verantwoordelijkheid zou moeten hebben binnen een applicatie of systeem. Dit maakt het makkelijker om code te begrijpen, aan te passen en te onderhouden.
 - Tentaire Operator: wanneer u een variabele heeft waarvan de waarde wordt bepaald door een 1-voorwaarde if else-verklaring, overweeg dan om een ​​ternaire operator te gebruiken: ![TentaireOperator](https://i.gyazo.com/da4426cbef1b89f44641021d37016404.png)
 - Variabels zijn altijd private tenzij een andere class de variabel moet kunnen gebruiken, in dat geval moeten er properties voor de variabel gemaakt worden.
 - Een functie is alleen “public” als een andere class de functie moet kunnen gebruiken.
