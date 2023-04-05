@@ -9,3 +9,4 @@ Deze gitflow geld voor zowel de artists als developers.
 - Elke sprint word er een versie gepushed vanaf develop naar master, dus daar komen alleen volledige versies op.
 - Iedere branch wordt gechecked door middel van een pull request voordat die naar de develop branch gaat, de pull request wordt altijd gedaan door een andere developer.
 - Zodra er een main versie gepushed word vanaf develop naar master (dus na elke sprint), worden de oude feature branches verwijderd, mits hij helemaal af is en geimplementeerd. Dit zorgt voor minder branches dus meer overzichtelijkheid. 
+- Als er meerdere branches bij elkaar moeten komen voor implementatie (b.v art of andere functionaliteiten) word er een "implementation" branch aangemaakt, als alles bij elkaar is gekomen & geimplementeerd word er een pull request gemaakt richting de "develop" branch
