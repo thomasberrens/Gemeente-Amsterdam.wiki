@@ -32,6 +32,7 @@ Voorbeeld TO-DO:
 - Characters worden aangegeven met de prefix: CH_{naam}.
 - Backgrounds worden aangegeven met de prefix: BG_{naam}.
 - Textures worden aangegeven met de prefix: T_{naam}.
+- Sprites worden aangegeven met de prefix: W_{naam}.
 - Materials worden aangegeven met de prefix: M_{naam}.
 - Animation Clips worden aangegeven met de prefix: A_{naam}.
 - UI elements worden aangegeven met de prefix: UI_{naam}.
