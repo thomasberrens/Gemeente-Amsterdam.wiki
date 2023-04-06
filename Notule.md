@@ -26,6 +26,11 @@
 - We willen een lijst scenario's bedenken.
 
 ## Sprint Review
+### Sprint 1
+- Meer andere scenario’s als je een foute optie aanklikt.
+- Als je een foute keuze zou maken bij een scenario, zou er nog een scenario moeten kunnen komen hoe je deze fout gaat oplossen.
+- Klant was enthousiast over de game en over de art stijl.
+- Voice over bij de teksten als we genoeg tijd hebben maar ze waren ook fan van de tekst.
 
 ## Sprint Planning
 ### Sprint 1 (21/03/2023) 
