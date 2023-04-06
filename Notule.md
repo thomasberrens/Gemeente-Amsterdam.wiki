@@ -2,6 +2,29 @@
 
 ## Sprint Retrospective
 
+#Sprint 1:
+
+**Wat ging goed: **
+- Communicatie in het team ging heel goed, veel contact op discord. Ook als iets klaar was werd dat goed gemeld zodat de developers konden implementeren.
+- Assets en art opleveren via Github ging best wel goed voor de artists die hier weinig ervaring mee hebben.
+- We wouden heel graag een shippable product kunnen opleveren en dat is best wel goed gelukt.
+- Er is een erg leuke teamsfeer, veel grapjes en gepraat.
+
+**Wat kan verbeterd worden:**
+- Eerder beginnen met de art te implementeren.
+- Deadlines moeten strikter worden opgesteld. 
+- Iets eerder beginnen met de presentatie te maken.
+- Trello taken aanmaken, updaten en bijwerken zou nog beter kunnen.
+- Github moet nog iets beter worden beheerst door artists.
+
+**Wat willen we de volgende sprint:**
+- Geen scènes aanmaken maar een systeem maken om scenario's toe te voegen.
+- We willen art hergebruiken. 
+- We willen vooral veel content pushen.
+- De developers willen een aantal feature sheets maken.
+- We willen goed de documentatie blijven bijhouden.
+- We willen een lijst scenario's bedenken.
+
 ## Sprint Review
 
 ## Sprint Planning
