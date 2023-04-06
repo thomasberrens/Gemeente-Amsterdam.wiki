@@ -4,7 +4,7 @@
 
 #Sprint 1:
 
-**Wat ging goed: **
+**Wat ging goed:**
 - Communicatie in het team ging heel goed, veel contact op discord. Ook als iets klaar was werd dat goed gemeld zodat de developers konden implementeren.
 - Assets en art opleveren via Github ging best wel goed voor de artists die hier weinig ervaring mee hebben.
 - We wouden heel graag een shippable product kunnen opleveren en dat is best wel goed gelukt.
