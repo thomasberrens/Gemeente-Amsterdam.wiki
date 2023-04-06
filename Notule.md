@@ -2,7 +2,7 @@
 
 ## Sprint Retrospective
 
-#Sprint 1:
+# Sprint 1:
 
 **Wat ging goed:**
 - Communicatie in het team ging heel goed, veel contact op discord. Ook als iets klaar was werd dat goed gemeld zodat de developers konden implementeren.
