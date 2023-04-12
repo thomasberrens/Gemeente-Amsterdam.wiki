@@ -8,7 +8,7 @@ A[Start Game] --> B(Start Next Scenario)
 B --> C(Start Cutscene)
 C --> D{Should Display Dialogue?}
 D -- Yes --> E(Show Dialogue)
-D -- No  --> F(Reset Scene and Start Next Scenario)
+D -- No  --> F(Reset Scene)
 E --> G(User Selects a Choice)
 G --> H{Has Follow-up Scenario?}
 H -- Yes --> I(Start Follow-up Scenario)
