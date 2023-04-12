@@ -48,3 +48,9 @@ Voorbeeld TO-DO:
 ### Implementeren
 - Iedere developer mag "feature" branches mergen naar de "develop" branch zolang de developer niet zelf de "eigenaar" is van de feature branch. Voordat de feature branch word gemerged naar develop moet er een pull request gemaakt zijn en gekeurd worden op code conventions / asset name conventions.
 - De art van artists kan ook door elke developer geïmplementeerd worden. In samenwerking met de artists word goed afgesteld of alles klopt.
+
+### Feature Sheets
+- Je maakt voor grote features of voor ingewikkelde features een feature sheet en deze zet je in de [README](https://github.com/thomasberrens/Gemeente-Amsterdam/blob/master/README.md).
+- Feature sheets worden gemaakt naar aanleiding van een template, zodat we een universele style hebben voor elke featuresheet.
+- Onder aan de feature sheet noteer je de naam (of namen) van de mensen die aan die feature hebben gewerkt.
+- Onder aan de feature sheet noteer je ook de naam van de feature waarover de feature sheet is gemaakt.
