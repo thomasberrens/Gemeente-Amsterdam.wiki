@@ -2,7 +2,7 @@ Hier komt het technisch ontwerp voor grote technische uitdagingen, hier werken w
 
 
 # Interactable scenarios.
-
+```mermaid
 flowchart TB
 A[Start Game] --> B(First Scenario Loaded)
 B --> C(Start Cutscene)
@@ -17,3 +17,4 @@ F --> J{Are There Any Scenarios Left?}
 J -- Yes --> B
 J -- No  --> K(End of Game)
 K --> L(Switch to End Scene)
+```
