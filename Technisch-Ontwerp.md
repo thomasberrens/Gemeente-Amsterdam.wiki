@@ -9,7 +9,7 @@ flowchart TB
 A[Start Game] --> B(Start Next Scenario)
 B --> C(Start Cutscene)
 C --> D{Should Display Dialogue?}
-D -- Yes --> E(Instantiate game objects for dialogue)
+D -- Yes --> E(Instantiate prefabs)
 D -- No  --> F(Reset Scene)
 E --> G(Show Dialogue)
 G --> H(User Selects a Choice)
