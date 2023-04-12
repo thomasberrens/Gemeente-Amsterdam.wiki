@@ -9,15 +9,16 @@ flowchart TB
 A[Start Game] --> B(Start Next Scenario)
 B --> C(Start Cutscene)
 C --> D{Should Display Dialogue?}
-D -- Yes --> E(Show Dialogue)
+D -- Yes --> E(Instantiate game objects for dialogue)
 D -- No  --> F(Reset Scene)
-E --> G(User Selects a Choice)
-G --> H(Add score to player based on the choice)
-H --> I{Has Follow-up Scenario?}
-I -- Yes --> J(Start Follow-up Scenario)
-I -- No  --> F
-F --> K{Are There Any Scenarios Left?}
-K -- Yes --> B
-K -- No  --> L(End of Game)
-L --> M(Switch to End Scene)
+E --> G(Show Dialogue)
+G --> H(User Selects a Choice)
+H --> I(Add score to player based on the choice)
+I --> J{Has Follow-up Scenario?}
+J -- Yes --> K(Start Follow-up Scenario)
+J -- No  --> F
+F --> L{Are There Any Scenarios Left?}
+L -- Yes --> B
+L -- No  --> M(End of Game)
+M --> N(Switch to End Scene)
 ```
