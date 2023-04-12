@@ -4,11 +4,11 @@ Hier komt het technisch ontwerp voor grote technische uitdagingen, hier werken w
 # Interactable scenarios.
 ```mermaid
 flowchart TB
-A[Start Game] --> B(First Scenario Loaded)
+A[Start Game] --> B(Start Next Scenario)
 B --> C(Start Cutscene)
 C --> D{Should Display Dialogue?}
 D -- Yes --> E(Show Dialogue)
-D -- No  --> F(Start Next Scenario)
+D -- No  --> F(Reset Scene and Start Next Scenario)
 E --> G(User Selects a Choice)
 G --> H{Has Follow-up Scenario?}
 H -- Yes --> I(Start Follow-up Scenario)
