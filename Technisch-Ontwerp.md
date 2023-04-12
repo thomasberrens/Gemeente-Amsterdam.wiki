@@ -12,11 +12,12 @@ C --> D{Should Display Dialogue?}
 D -- Yes --> E(Show Dialogue)
 D -- No  --> F(Reset Scene)
 E --> G(User Selects a Choice)
-G --> H{Has Follow-up Scenario?}
-H -- Yes --> I(Start Follow-up Scenario)
-H -- No  --> F
-F --> J{Are There Any Scenarios Left?}
-J -- Yes --> B
-J -- No  --> K(End of Game)
-K --> L(Switch to End Scene)
+G --> H(Add score to player based on the choice)
+H --> I{Has Follow-up Scenario?}
+I -- Yes --> J(Start Follow-up Scenario)
+I -- No  --> F
+F --> K{Are There Any Scenarios Left?}
+K -- Yes --> B
+K -- No  --> L(End of Game)
+L --> M(Switch to End Scene)
 ```
