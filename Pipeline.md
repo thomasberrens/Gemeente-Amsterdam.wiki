@@ -37,7 +37,6 @@ Voorbeeld TO-DO:
 - Animation Clips worden aangegeven met de prefix: A_{naam}.
 - UI elements worden aangegeven met de prefix: UI_{naam}.
 - Audio Files worden aangegeven met de prefix: AU_{naam}.
-- Video Files worden aangegeven met de prefix: V_{naam}.
 - Visual Sheets worden aangegeven met de prefix: VS_{naam}.
 
 ### File Sharing
