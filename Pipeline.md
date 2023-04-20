@@ -30,6 +30,7 @@ Voorbeeld TO-DO:
 
 ### Asset name conventions
 - Characters worden aangegeven met de prefix: CH_{naam}.
+- Prefabs worden aangegeven met de prefix: P_{naam}.
 - Backgrounds worden aangegeven met de prefix: BG_{naam}.
 - Textures worden aangegeven met de prefix: T_{naam}.
 - Sprites worden aangegeven met de prefix: S_{naam}.
