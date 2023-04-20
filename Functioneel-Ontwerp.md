@@ -11,11 +11,7 @@ Het spel begint met een korte introductie. Op en rondom je werk zal je verschill
 
 ## 1. Introductie
 
-Bij het opstarten van de game komt de gebruiker op het hoofdscherm. Hier kan de gebruiker:
 
-- Spelen
-- Instellingen
-- Credits
 
 ## 2. Spelverloop
 
@@ -35,15 +31,24 @@ Na de cutscene krijgt de gebruiker een dialoog te zien, waarin ze een keuze moet
 
 Gebruikers verdienen pluspunten voor het maken van goede keuzes en krijgen minpunten voor het maken van foute keuzes. Het doel is om zoveel mogelijk pluspunten te verzamelen gedurende de game.
 
-## 3. Eindscherm
+## 3. User Interface.
+
+## 3.1 Start scherm
+Bij het opstarten van de game komt de gebruiker op het hoofdscherm. Hier kan de gebruiker:
+
+- De game starten.
+- Instellingen aanpassen aan de hand van de gebruiker zijn wens.
+- De namen van de ontwikkelaars bekijken.
+
+## 3.2 Eind scherm
 
 Wanneer de game eindigt, krijgt de gebruiker zijn of haar totale score te zien. Ze kunnen ervoor kiezen om de game opnieuw te spelen, de game af te sluiten of terug te keren naar het hoofdscherm.
 
-## 4. Instellingen
+## 3.3 Instellingen
 
 Gebruikers kunnen de instellingen aanpassen, zoals geluidsniveaus.
 
-## 5. Credits
+## 3.4 Credits
 
 Het creditscherm toont de namen van de ontwikkelaars.
 
