@@ -1,8 +1,3 @@
-## In het kort:
-
-In het algemeen zal het spel een simulatie zijn van een dag werken bij de gemeente Amsterdam, waarbij de speler in aanraking komt met verschillende interacties en keuzes moet maken die hun score beïnvloeden. 
-Het spel begint met een korte introductie. Op en rondom je werk zal je verschillende interacties krijgen wat bestaat uit valse e-mails, social engineering, valse telefoontjes, oplichters, etc. Hieruit wordt je voortgang bijgehouden met welke opties/keuzes je hebt gekozen. Als speler wil je zo weinig mogelijk fouten maken. Als je werkdag erop zit krijg je een uitslag van je score met hoeveel fouten je hebt gemaakt en hoeveel goed. Het spel leert over online veiligheid en hoe je bepaalde cybersecurity scenario's kan vermijden binnen een bedrijf of instantie. 
-
 # Functioneel Design: Informatiebeveiliging Amsterdam
 
 **Doelgroep:** Medewerkers (ambtenaren) van de gemeente Amsterdam.
@@ -11,7 +6,8 @@ Het spel begint met een korte introductie. Op en rondom je werk zal je verschill
 
 ## 1. Introductie
 
-
+In het algemeen zal het spel een simulatie zijn van een dag werken bij de gemeente Amsterdam, waarbij de speler in aanraking komt met verschillende interacties en keuzes moet maken die hun score beïnvloeden. 
+Het spel begint met een korte introductie. Op en rondom je werk zal je verschillende interacties krijgen wat bestaat uit phishing e-mails, social engineering etc. Hieruit wordt je voortgang bijgehouden met welke opties/keuzes je hebt gekozen. Als speler wil je zo weinig mogelijk fouten maken. Als je werkdag erop zit krijg je een uitslag van je score met hoeveel fouten je hebt gemaakt en hoeveel goed. Het spel leert over online veiligheid en hoe je bepaalde cybersecurity scenario's kan vermijden binnen een bedrijf of instantie. 
 
 ## 2. Spelverloop
 
