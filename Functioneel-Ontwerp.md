@@ -41,14 +41,14 @@ Wanneer de game eindigt, krijgt de gebruiker zijn of haar totale score te zien. 
 
 ## 4. Instellingen
 
-Gebruikers kunnen de instellingen aanpassen, zoals geluidsniveaus en ondertiteling.
+Gebruikers kunnen de instellingen aanpassen, zoals geluidsniveaus.
 
 ## 5. Credits
 
-Het creditscherm toont de namen van de ontwikkelaars en andere betrokken partijen.
+Het creditscherm toont de namen van de ontwikkelaars.
 
 
-
+## Oud
 
 
 - Startscherm: Het spel begint met een startscherm waar de speler het spel kan starten, bepaalde settings kan aanpassen en de credits kan bekijken.
@@ -70,3 +70,5 @@ Het creditscherm toont de namen van de ontwikkelaars en andere betrokken partije
 - Keuzes: De speler moet tijdens het spel keuzes maken die zijn score beïnvloeden. De speler moet bijvoorbeeld kiezen of hij een verdachte e-mail opent of niet. Deze keuzes zijn van invloed op de totale score van de speler.
 
 - Scherm met resultaten: Aan het einde van het spel krijgt de speler een resultatenscherm te zien dat zijn score weergeeft en eventuele fouten van de dag aangeeft. De speler kan dan opnieuw spelen en proberen zijn score te verbeteren.
+
+***
