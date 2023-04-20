@@ -3,46 +3,50 @@
 In het algemeen zal het spel een simulatie zijn van een dag werken bij de gemeente Amsterdam, waarbij de speler in aanraking komt met verschillende interacties en keuzes moet maken die hun score beïnvloeden. 
 Het spel begint met een korte introductie. Op en rondom je werk zal je verschillende interacties krijgen wat bestaat uit valse e-mails, social engineering, valse telefoontjes, oplichters, etc. Hieruit wordt je voortgang bijgehouden met welke opties/keuzes je hebt gekozen. Als speler wil je zo weinig mogelijk fouten maken. Als je werkdag erop zit krijg je een uitslag van je score met hoeveel fouten je hebt gemaakt en hoeveel goed. Het spel leert over online veiligheid en hoe je bepaalde cybersecurity scenario's kan vermijden binnen een bedrijf of instantie. 
 
-## Functioneel Design:
+# Functioneel Design: Informatiebeveiliging Amsterdam
 
-Informatiebeveiliging Amsterdam.
+**Doelgroep:** Medewerkers (ambtenaren) van de gemeente Amsterdam.
 
-Doelgroep: Medewerkers (ambtenaren) van de gemeente Amsterdam.
+**Doel:** Bewustwording creëren over informatiebeveiliging, social engineering en cybersecurity in het algemeen.
 
-Doel: Bewustwording creëren over informatiebeveiliging, social engineering en cybersecurity in het algemeen.
+## 1. Introductie
 
-1. Introductie
 Bij het opstarten van de game komt de gebruiker op het hoofdscherm. Hier kan de gebruiker:
-* Spelen
-* Instellingen
-* Credits
 
-2. Spelverloop
+- Spelen
+- Instellingen
+- Credits
 
-2.1. Scenario's
+## 2. Spelverloop
+
+### 2.1. Scenario's
 
 De game bestaat uit verschillende scenario's die medewerkers kunnen tegenkomen in hun dagelijkse werkzaamheden. Elk scenario bestaat uit een cutscene, gevolgd door een dialoog waarin de gebruiker een keuze moet maken.
 
-2.2. Cutscenes
+### 2.2. Cutscenes
 
 Cutscenes zijn geanimeerde video's of afbeeldingen die het scenario introduceren. Ze bevatten situaties die te maken hebben met informatiebeveiliging, social engineering en cybersecurity.
 
-2.3. Dialogen en keuzes
+### 2.3. Dialogen en keuzes
 
 Na de cutscene krijgt de gebruiker een dialoog te zien, waarin ze een keuze moeten maken over hoe ze zouden handelen in de situatie. Er zijn meerdere keuzes beschikbaar, en sommige keuzes leiden tot betere uitkomsten dan anderen.
 
-2.4. Punten
+### 2.4. Punten
 
 Gebruikers verdienen pluspunten voor het maken van goede keuzes en krijgen minpunten voor het maken van foute keuzes. Het doel is om zoveel mogelijk pluspunten te verzamelen gedurende de game.
 
-3. Eindscherm
+## 3. Eindscherm
+
 Wanneer de game eindigt, krijgt de gebruiker zijn of haar totale score te zien. Ze kunnen ervoor kiezen om de game opnieuw te spelen, de game af te sluiten of terug te keren naar het hoofdscherm.
 
-4. Instellingen.
+## 4. Instellingen
+
 Gebruikers kunnen de instellingen aanpassen, zoals geluidsniveaus en ondertiteling.
 
-5. Credits
+## 5. Credits
+
 Het creditscherm toont de namen van de ontwikkelaars en andere betrokken partijen.
+
 
 
 
