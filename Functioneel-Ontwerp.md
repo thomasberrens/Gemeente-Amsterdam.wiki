@@ -33,22 +33,22 @@ Gebruikers verdienen pluspunten voor het maken van goede keuzes en krijgen minpu
 
 ## 3. User Interface.
 
-## 3.1 Start scherm
+### 3.1 Start scherm
 Bij het opstarten van de game komt de gebruiker op het hoofdscherm. Hier kan de gebruiker:
 
 - De game starten.
 - Instellingen aanpassen aan de hand van de gebruiker zijn wens.
 - De namen van de ontwikkelaars bekijken.
 
-## 3.2 Eind scherm
+### 3.2 Eind scherm
 
 Wanneer de game eindigt, krijgt de gebruiker zijn of haar totale score te zien. Ze kunnen ervoor kiezen om de game opnieuw te spelen, de game af te sluiten of terug te keren naar het hoofdscherm.
 
-## 3.3 Instellingen
+### 3.3 Instellingen
 
 Gebruikers kunnen de instellingen aanpassen, zoals geluidsniveaus.
 
-## 3.4 Credits
+### 3.4 Credits
 
 Het creditscherm toont de namen van de ontwikkelaars.
 
