@@ -13,14 +13,9 @@ Doel: Bewustwording creëren over informatiebeveiliging, social engineering en c
 
 1. Introductie
 Bij het opstarten van de game komt de gebruiker op het hoofdscherm. Hier kan de gebruiker:
-
-a. Spelen
-
-b. Instellingen
-
-c. Credits
-
-
+* Spelen
+* Instellingen
+* Credits
 
 2. Spelverloop
 
