@@ -17,7 +17,7 @@ De game bestaat uit verschillende scenario's die medewerkers kunnen tegenkomen i
 
 ### 2.2. Cutscenes
 
-Cutscenes zijn geanimeerde video's of afbeeldingen die het scenario introduceren. Ze bevatten situaties die te maken hebben met informatiebeveiliging, social engineering en cybersecurity.
+Cutscenes zijn geanimeerde video's die het scenario introduceren. Ze bevatten situaties die te maken hebben met informatiebeveiliging, social engineering en cybersecurity.
 
 ### 2.3. Dialogen en keuzes
 
