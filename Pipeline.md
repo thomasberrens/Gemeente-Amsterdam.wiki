@@ -34,7 +34,7 @@ Voorbeeld TO-DO:
 - Textures worden aangegeven met de prefix: T_{naam}.
 - Sprites worden aangegeven met de prefix: S_{naam}.
 - Materials worden aangegeven met de prefix: M_{naam}.
-- Animation Clips worden aangegeven met de prefix: A_{naam}.
+- Animations worden aangegeven met de prefix: A_{naam}.
 - UI elements worden aangegeven met de prefix: UI_{naam}.
 - Audio Files worden aangegeven met de prefix: AU_{naam}.
 - Visual Sheets worden aangegeven met de prefix: VS_{naam}.
