@@ -14,10 +14,15 @@ Voorbeeld user story:
 - Een TODO is een concreet omschrijving van wat er gedaan moet worden voor een userstory.
 - Een TODO word aangegeven met {UID}.{TODO nummer}: omschrijving. De UID is de UID van de userstory, de TODO nummer begint bij 1 en bouwt op afhankelijk van de aantal TODOs die er zijn voor de userstory.
 - Als een developer of artist aan de TODO werkt voegt diegene zichzelf toe als "Lid" aan de TODO.
+- Er mogen "sub-tasks" aangemaakt worden voor TODOs, deze worden aangegeven met {UID}.{TODO nummer}.{sub-task nummer}. Sub-tasks dienen als een onderliggende TODO van een bestaande TODO.
 
 Voorbeeld TO-DO:
 - 1.1: Create a "Piggybacking" scenario.
 - 1.2: Create a "Phishing mail" scenario.
+
+Voorbeeld sub-task:
+- 1.1.1: Create a UI for the piggybacking scenario.
+- 1.2.1: Create a scriptable object for the phishing mail scenario.
 
 ### Trello Workflow
 - Als je aan een userstory gaat werken, maak je er een TODO voor aan mits die nog niet bestaat.
