@@ -47,4 +47,5 @@
 - Na feedback van de klant hebben we besloten om een userstory aan te maken voor audio in de game.
 - We hebben besloten om deze sprint voornamelijk te focussen op zoveel mogelijk scenario's te maken zodat er meer content is in de game. Om deze reden hebben we ook een TODO gemaakt (als soortvan optimalisatie) om scenario's te kunnen maken via scriptable objects in plaats van scenes. 
 - Code documenteren (functie beschrijvingen maken)
+- Subtasks introduceren voor TODO's
 
