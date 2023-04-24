@@ -1,4 +1,7 @@
-Welcome to the Gemeente-Amsterdam wiki!
+Welkom naar de Gemeente-Amsterdam wiki!
+
+Hier vind je al onze documentatie, design keuzes, flowcharts en nog veel meer.
+ 
 
 ## Inhoudsopgave
 
