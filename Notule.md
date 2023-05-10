@@ -20,7 +20,7 @@
 **Wat willen we de volgende sprint:**
 - Geen scènes aanmaken maar een systeem maken om scenario's gemakkelijk toe te voegen.
 - We willen art hergebruiken. 
-- We willen vooral veel content pushen.
+- We willen vooral veel content maken.
 - De developers willen een aantal feature sheets maken.
 - We willen goed de documentatie blijven bijhouden.
 - We willen een lijst scenario's bedenken.
