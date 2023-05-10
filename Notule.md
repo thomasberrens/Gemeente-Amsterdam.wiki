@@ -53,7 +53,7 @@
 ### Sprint 2:
 
 **Wat ging goed:**
-- Deadlines, trello, communicatie ging beter dan vorige sprint.
+- Communicatie ging beter dan vorige sprint over Deadlines, Trello.
 - GitHub word goed gebruikt ook door de artist.
 - Documentatie word goed bijgehouden.
 - Goede utility systems gebouwd waardoor het makkelijk aanpasbaar is.
