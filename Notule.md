@@ -32,21 +32,21 @@
 - GitHub word goed gebruikt ook door de artist.
 - Documentatie word goed bijgehouden.
 - Goede utility systems gebouwd waardoor het makkelijk aanpasbaar is.
-- Aanwezigheid
+- Aanwezigheid.
 
 **Wat kan verbeterd worden:**
-- Voortaan alles op trello zetten kwa taken wie wat doet (art).
+- Voortaan alles op trello zetten (taken wie wat doet) art.
 - Nog beter letten op aanwezigheid.
 - scenario’s beter documenteren. 
 
 **Wat willen we de volgende sprint:**
-- user testen 
-- Cutscenes langer laten afspelen (dialoog) 
-- Nieuwe scenario’s implementeren
-- Follow up scenario’s toevoegen
-- Resultaten goed laten zien geen score
-- Audio 
-- Documentatie verder uitbreiden
+- user testen.
+- Cutscenes langer laten afspelen (dialoog).
+- Nieuwe scenario’s implementeren.
+- Follow up scenario’s toevoegen.
+- Resultaten goed laten zien van de antwoorden die de speler kiest.
+- Audio.
+- Documentatie verder uitbreiden.
 
 ## Sprint Review
 ### Sprint 1
