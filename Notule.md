@@ -25,6 +25,29 @@
 - We willen goed de documentatie blijven bijhouden.
 - We willen een lijst scenario's bedenken.
 
+### Sprint 2:
+
+**Wat ging goed:**
+- Deadlines, trello, communicatie ging beter dan vorige sprint.
+- GitHub word goed gebruikt ook door de artist.
+- Documentatie word goed bijgehouden.
+- Goede utility systems gebouwd waardoor het makkelijk aanpasbaar is.
+- Aanwezigheid
+
+**Wat kan verbeterd worden:**
+- Voortaan alles op trello zetten kwa taken wie wat doet (art).
+- Nog beter letten op aanwezigheid.
+- scenario’s beter documenteren. 
+
+**Wat willen we de volgende sprint:**
+- user testen 
+- Cutscenes langer laten afspelen (dialoog) 
+- Nieuwe scenario’s implementeren
+- Follow up scenario’s toevoegen
+- Resultaten goed laten zien geen score
+- Audio 
+- Documentatie verder uitbreiden
+
 ## Sprint Review
 ### Sprint 1
 - Klant was enthousiast over de game en over de art stijl.
