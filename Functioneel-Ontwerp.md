@@ -55,16 +55,19 @@ Het creditscherm toont de namen van de ontwikkelaars.
 
 Wanneer een gebruiker op de website komt kan de persoon in kwestie kiezen om in te loggen of de game te spelen.
 
-## 3.2 Dashboard
+## 3.2 Inloggen
 
-### 3.2.1 Analytics
+Als de gebruiker bij het inlogscherm terecht komt en de juiste gegevens ingevuld word de gebruiker doorgestuurd naar het dashboard.
+
+## 3.3 Dashboard
+
+### 3.3.1 Analytics
 
 Administrators moeten de keuzes die de gebruikers gemaakt hebben via de game kunnen inzien.
 
-### 3.2.2 Spelers maken
+### 3.3.2 Spelers maken
 
 Administrators moeten gebruikers die de game willen spelen een identifier geven zodat de gemaakte keuzes kunnen terug gekoppeld worden aan de gebruiker.
-
 
 ## 4. Rest API
 
