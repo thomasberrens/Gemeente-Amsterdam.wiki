@@ -93,5 +93,3 @@ Voor de REST Api maken we gebruik van "Spring Boot", dat is een framework wat he
 
 ### Database
 Als database maken we gebruik van "MariaDB", MariaDB is een versie van MySQL maar dan met backwards compatibality en een paar extra features; ook word MariaDB standaard meegeleverd bij het Spring Boot framework
-
-
