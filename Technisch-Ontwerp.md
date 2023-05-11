@@ -59,12 +59,14 @@ Als database maken we gebruik van "MariaDB", MariaDB is een versie van MySQL maa
 ```mermaid
 flowchart TB
     A[Player Starts Game] --> B[Player Fills in PlayerIdentifier]
-    B --> C[Game Generates Game Identifier]
-    C -- Game Identifier & PlayerIdentifier --> D[Send data to REST API]
-    D --> E{Player Makes a Choice}
-    E -- Choice Data & Game Identifier --> F[Send data to REST API]
-    F --> G[Register Choice Data for Game Identifier]
-    G --> E
+    B --> C{Requests authentication \n with  the rest api \n using the player identifier}
+    C -- Succesfull --> D[REST API generates game identifier]
+    D --> E[REST API sets game identifier as the response]
+    E --> F[Game registers the game identifier from the response]
+    F --> G{Player Makes a Choice}
+    G -- Choice Data & Game Identifier --> H[Send data to REST API]
+    H --> I[Register Choice Data for Game Identifier]
+    I --> G
 ```
 
 ### Website Dashboard panel
