@@ -51,11 +51,11 @@ Het creditscherm toont de namen van de ontwikkelaars.
 
 ## 3. Website
 
-### 3.1 Home pagina
+## 3.1 Home pagina
 
 Wanneer een gebruiker op de website komt kan de persoon in kwestie kiezen om in te loggen of de game te spelen.
 
-### 3.2 Inloggen
+## 3.2 Inloggen
 
 Als de gebruiker bij het inlogscherm terecht komt en de juiste gegevens ingevuld word de gebruiker doorgestuurd naar het dashboard.
 
