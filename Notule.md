@@ -24,6 +24,7 @@
 - De developers willen een aantal feature sheets maken.
 - We willen goed de documentatie blijven bijhouden.
 - We willen een lijst scenario's bedenken.
+- Followup scenarios na specifieke keuzes.
 
 ### Sprint 2:
 
