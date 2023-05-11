@@ -36,7 +36,7 @@ De klant had als feedback dat ze de keuzes die spelers hebben gemaakt wouden inz
 - Er moet een REST Api komen dat de gemaakte keuzes van een speler kan opslaan & ophalen.
 - Administrators moeten gebruikers kunnen aanmaken dat vervolgens een identifier genereerd, dat moet de speler vervolgens invullen in de game als een soortvan authenticatie. De gemaakte keuzes worden dan gekoppeld aan die identifier.
 
-### Hoe de game met de REST API samen werkt.
+### Hoe de game met de REST API samenwerkt.
 ```mermaid
 flowchart TB
     A[Player Starts Game] --> B[Player Fills in PlayerIdentifier]
@@ -51,7 +51,21 @@ flowchart TB
 ```
 
 ## Website
-
+``` mermaid
+flowchart TB
+ A[User visits website] --> B[User clicks on play game button]
+ B --> D[User gets redirected \n to the web page of the game]
+ A --> C[User clicks on login button]
+ C --> E[User fills in email & password]
+ E --> F[User clicks on login]
+ F --> G[Website makes a login request \n to the REST API with the given \n email & password]
+ G --> H[REST API encrypts given password]
+ H --> I{REST API checks if \n given email matches with the \n encrypted password \n in the database}
+ I -- true --> J[REST API creates a authentication token]
+ J --> K[REST API sets the authentication token  \n as the response of the login request]
+ K --> L[Website registers the authentication token]
+ L --> M[User gets redirected to the dashboard panel]
+```
 ### Framework
 Voor de website gebruiken we het "VueJS" framework aangezien VueJS het mogelijk maakt om snel websites te maken op een gemakkelijke manier.
 
