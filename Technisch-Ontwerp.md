@@ -81,9 +81,9 @@ flowchart TB
     B --> C[REST API collects \nall the players \nfrom the database]
     C --> D[REST API sets all \n the collected players \n as response]
     D --> E[The collected players \n are displayed on the dashboard]
-    E --> F{Admin clicks on a user}
+    E --> F{Admin clicks on a player}
     F --> G[Admin will be redirected to \n a page based on the player]
-    G --> H[Admin views a history of \n games played from the user]
+    G --> H[Admin views a history of \n games played by the player]
 ```
 
 ## REST Api
