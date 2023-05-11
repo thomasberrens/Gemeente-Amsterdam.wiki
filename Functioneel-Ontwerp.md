@@ -79,3 +79,4 @@ De data die we opslaan komt terecht in een database.
 
 De communicatie naar en van de REST api word gedaan door middel van "JSON".
 
+
