@@ -49,6 +49,11 @@ Gebruikers kunnen de instellingen aanpassen, zoals geluidsniveaus.
 Het creditscherm toont de namen van de ontwikkelaars.
 
 
+## 3. Website & REST API
+
+### 
+
+
 ## Oud
 
 
