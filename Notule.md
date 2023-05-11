@@ -44,7 +44,7 @@
 - user testen.
 - Cutscenes langer laten afspelen (dialoog).
 - Nieuwe scenario’s implementeren (datalekken).
-- Follow up scenario’s toevoegen.
+- Extra follow up scenario’s toevoegen.
 - Resultaten goed laten zien van de antwoorden die de speler kiest.
 - Audio.
 - Documentatie verder uitbreiden.
