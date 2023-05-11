@@ -26,3 +26,13 @@ L -- Yes --> B
 L -- No  --> M(End of Game)
 M --> N(Switch to End Scene)
 ```
+
+## Keuzes van gebruikers opslaan.
+
+De klant had als feedback dat ze de keuzes die spelers hebben gemaakt wouden inzien, hierdoor concludeerden we de volgende dingen:
+- Er moet een soortvan "player identifier" zodat we de gemaakte keuzes kunnen terugkoppelen aan een speler.
+- Er moet een database komen om de speler zijn keuzes op te slaan.
+- Er moet een platform (wij kozen voor een website) komen om de keuzes van spelers terug te zien.
+- Er moet een REST Api komen dat de gemaakte keuzes van een speler kan opslaan & ophalen.
+
+-- komt nog
