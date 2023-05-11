@@ -55,6 +55,8 @@ flowchart TB
 flowchart TB
  A[User visits website] --> B[User clicks on play game button]
  B --> D[User gets redirected \n to the web page of the game]
+ D --> X[WebGL loads the game]
+ X --> Y[User can play the game]
  A --> C[User clicks on login button]
  C --> E[User fills in email & password]
  E --> F[User clicks on login]
