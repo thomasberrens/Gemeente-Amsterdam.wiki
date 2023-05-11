@@ -36,7 +36,19 @@ De klant had als feedback dat ze de keuzes die spelers hebben gemaakt wouden inz
 - Er moet een REST Api komen dat de gemaakte keuzes van een speler kan opslaan & ophalen.
 - Administrators moeten gebruikers kunnen aanmaken dat vervolgens een identifier genereerd, dat moet de speler vervolgens invullen in de game als een soortvan authenticatie. De gemaakte keuzes worden dan gekoppeld aan die identifier.
 
-
+### Hoe de game met de REST API samen werkt.
+```mermaid
+flowchart TB
+    A[Player Starts Game] --> B[Player Fills in PlayerIdentifier]
+    B --> C{Requests authentication \n with  the rest api \n using the player identifier}
+    C -- Succesfull --> D[REST API generates game identifier]
+    D --> E[REST API sets game identifier as the response]
+    E --> F[Game registers the game identifier from the response]
+    F --> G{Player Makes a Choice}
+    G -- Choice Data & Game Identifier --> H[Send data to REST API]
+    H --> I[Register Choice Data for Game Identifier]
+    I --> G
+```
 
 ## Website
 
@@ -54,20 +66,6 @@ Voor de REST Api maken we gebruik van "Spring Boot", dat is een framework wat he
 ### Database
 Als database maken we gebruik van "MariaDB", MariaDB is een versie van MySQL maar dan met backwards compatibality en een paar extra features; ook word MariaDB standaard meegeleverd bij het Spring Boot framework
 
-
-### Game communicatie met REST API
-```mermaid
-flowchart TB
-    A[Player Starts Game] --> B[Player Fills in PlayerIdentifier]
-    B --> C{Requests authentication \n with  the rest api \n using the player identifier}
-    C -- Succesfull --> D[REST API generates game identifier]
-    D --> E[REST API sets game identifier as the response]
-    E --> F[Game registers the game identifier from the response]
-    F --> G{Player Makes a Choice}
-    G -- Choice Data & Game Identifier --> H[Send data to REST API]
-    H --> I[Register Choice Data for Game Identifier]
-    I --> G
-```
 
 ### Website Dashboard panel
 ```mermaid
