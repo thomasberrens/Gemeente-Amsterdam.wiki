@@ -55,7 +55,7 @@ Het creditscherm toont de namen van de ontwikkelaars.
 
 Wanneer een gebruiker op de website komt kan de persoon in kwestie kiezen om in te loggen of de game te spelen.
 
-## 3.2 Inloggen
+### 3.2 Inloggen
 
 Als de gebruiker bij het inlogscherm terecht komt en de juiste gegevens ingevuld word de gebruiker doorgestuurd naar het dashboard.
 
