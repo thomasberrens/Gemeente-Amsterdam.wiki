@@ -34,7 +34,9 @@ De klant had als feedback dat ze de keuzes die spelers hebben gemaakt wouden inz
 - Er moet een database komen om de speler zijn keuzes op te slaan.
 - Er moet een platform (wij kozen voor een website) komen om de keuzes van spelers terug te zien.
 - Er moet een REST Api komen dat de gemaakte keuzes van een speler kan opslaan & ophalen.
-- Administrators moeten gebruikers kunnen aanmaken dat vervolgens een identifier genereerd, dat moet de speler vervolgens invullen in de game als een soortvan authenticatie. De gemaakte keuzes worden dan gekoppeld aan die identifier
+- Administrators moeten gebruikers kunnen aanmaken dat vervolgens een identifier genereerd, dat moet de speler vervolgens invullen in de game als een soortvan authenticatie. De gemaakte keuzes worden dan gekoppeld aan die identifier.
+
+
 
 ## Website
 
@@ -43,7 +45,6 @@ Voor de website gebruiken we het "VueJS" framework aangezien VueJS het mogelijk 
 
 ### CSS
 We gebruiken "TailwindCSS" als extra CSS zodat wegemakkelijk & snel uitgebreide CSS kunnen maken voor de website. 
--- komt nog
 
 ## REST Api
 
@@ -53,6 +54,22 @@ Voor de REST Api maken we gebruik van "Spring Boot", dat is een framework wat he
 ### Database
 Als database maken we gebruik van "MariaDB", MariaDB is een versie van MySQL maar dan met backwards compatibality en een paar extra features; ook word MariaDB standaard meegeleverd bij het Spring Boot framework
 
-
+```mermaid
+flowchart TB
+    A[Player Starts Game] --> B[Player Fills in PlayerIdentifier]
+    B --> C[Game Generates Game Identifier]
+    C --> D[Send Game Identifier & PlayerIdentifier to REST API]
+    D --> E{Player Makes a Choice}
+    E -- Choice Data & Game Identifier --> F[Send Data to REST API]
+    F --> G[Register Choice Data for Game Identifier]
+    G --> E
+    H[Admin Accesses Dashboard Panel] --> I[Admin Sees All Player Names]
+    I --> J[Admin Clicks on a Player]
+    J --> K[Admin Sees List of Games Played by Player]
+    K --> L[Admin Clicks on a Game]
+    L --> M[Admin Sees Graph Based on Score of Choices]
+    M --> N[Admin Hovers Over Data Point (Optional)]
+    N --> O[Admin Sees Choice & Scenario Information]
+```
 
 
