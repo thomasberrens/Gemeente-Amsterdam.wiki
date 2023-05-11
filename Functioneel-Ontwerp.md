@@ -55,9 +55,9 @@ Het creditscherm toont de namen van de ontwikkelaars.
 
 Wanneer een gebruiker op de website komt kan de persoon in kwestie kiezen om in te loggen of de game te spelen.
 
-### 3.2 Dashboard
+## 3.2 Dashboard
 
-## 3.2.1 Analytics
+### 3.2.1 Analytics
 
 Administrators moeten de keuzes die de gebruikers gemaakt hebben via de game kunnen inzien.
 
