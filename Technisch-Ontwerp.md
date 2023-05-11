@@ -74,6 +74,18 @@ Voor de website gebruiken we het "VueJS" framework aangezien VueJS het mogelijk 
 ### CSS
 We gebruiken "TailwindCSS" als extra CSS zodat wegemakkelijk & snel uitgebreide CSS kunnen maken voor de website. 
 
+### Dashboard panel
+```mermaid
+flowchart TB
+    A[Admin accesses dashboard panel] --> B[Website sends a request \n to get all the players from \n the REST API]
+    B --> C[REST API collects \nall the players \nfrom the database]
+    C --> D[REST API sets all \n the collected players \n as response]
+    D --> E[The collected players \n are displayed on the dashboard]
+    E --> F[Admin clicks on a user]
+    F --> G[Admin will be redirected to \n a page based on the player]
+    G --> H[Admin views a history of \n games played from the user]
+```
+
 ## REST Api
 
 ### Framework
@@ -82,16 +94,4 @@ Voor de REST Api maken we gebruik van "Spring Boot", dat is een framework wat he
 ### Database
 Als database maken we gebruik van "MariaDB", MariaDB is een versie van MySQL maar dan met backwards compatibality en een paar extra features; ook word MariaDB standaard meegeleverd bij het Spring Boot framework
 
-
-### Website Dashboard panel
-```mermaid
-flowchart TB
-    H[Admin Accesses Dashboard Panel] --> I[Admin Sees All Player Names]
-    I --> J[Admin Clicks on a Player]
-    J --> K[Admin Sees List of Games Played by Player]
-    K --> L[Admin Clicks on a Game]
-    L --> M[Admin Sees Graph Based on Score of Choices]
-    M --> N[Admin Hovers Over Data Point ]
-    N --> O[Admin Sees Choice & Scenario Information]
-```
 
