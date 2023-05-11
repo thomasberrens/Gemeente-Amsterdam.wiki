@@ -49,5 +49,30 @@ Gebruikers kunnen de instellingen aanpassen, zoals geluidsniveaus.
 Het creditscherm toont de namen van de ontwikkelaars.
 
 
-## 3. Website & REST API
+## 3. Website
+
+### 3.1 Home pagina
+
+Wanneer een gebruiker op de website komt kan de persoon in kwestie kiezen om in te loggen of de game te spelen.
+
+### 3.2 Dashboard
+
+## 3.2.1 Analytics
+
+Administrators moeten de keuzes die de gebruikers gemaakt hebben via de game kunnen inzien.
+
+### 3.2.2 Spelers maken
+
+Administrators moeten gebruikers die de game willen spelen een identifier geven zodat de gemaakte keuzes kunnen terug gekoppeld worden aan de gebruiker.
+
+
+## 4. Rest API
+
+### 4.1 Database
+
+De data die we opslaan komt terecht in een database.
+
+### 4.2 Communicatie
+
+De communicatie naar en van de REST api word gedaan door middel van "JSON".
 
