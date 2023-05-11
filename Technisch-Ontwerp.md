@@ -67,7 +67,7 @@ flowchart TB
     G --> E
 ```
 
-### Website 
+### Website Dashboard panel
 ```mermaid
 flowchart TB
     H[Admin Accesses Dashboard Panel] --> I[Admin Sees All Player Names]
