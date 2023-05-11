@@ -34,5 +34,8 @@ De klant had als feedback dat ze de keuzes die spelers hebben gemaakt wouden inz
 - Er moet een database komen om de speler zijn keuzes op te slaan.
 - Er moet een platform (wij kozen voor een website) komen om de keuzes van spelers terug te zien.
 - Er moet een REST Api komen dat de gemaakte keuzes van een speler kan opslaan & ophalen.
+- Administrators moeten gebruikers kunnen aanmaken dat vervolgens een identifier genereerd, dat moet de speler vervolgens invullen in de game als een soortvan authenticatie. De gemaakte keuzes worden dan gekoppeld aan die identifier
 
 -- komt nog
+
+
