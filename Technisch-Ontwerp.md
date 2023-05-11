@@ -36,6 +36,14 @@ De klant had als feedback dat ze de keuzes die spelers hebben gemaakt wouden inz
 - Er moet een REST Api komen dat de gemaakte keuzes van een speler kan opslaan & ophalen.
 - Administrators moeten gebruikers kunnen aanmaken dat vervolgens een identifier genereerd, dat moet de speler vervolgens invullen in de game als een soortvan authenticatie. De gemaakte keuzes worden dan gekoppeld aan die identifier
 
+### Website
+
+Voor de website gebruiken we het "VueJS" framework aangezien Thomas Berrens daar het meest ervaring in heeft, VueJS maakt het mogelijk om snel websites te maken op een gemakkelijke manier.
+
+#### CSS
+We gebruiken "TailwindCSS" als extra CSS zodat wegemakkelijk & snel uitgebreide CSS kunnen maken voor de website. 
 -- komt nog
+
+
 
 
