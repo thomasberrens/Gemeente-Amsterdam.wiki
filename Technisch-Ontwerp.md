@@ -37,12 +37,17 @@ De klant had als feedback dat ze de keuzes die spelers hebben gemaakt wouden inz
 - Administrators moeten gebruikers kunnen aanmaken dat vervolgens een identifier genereerd, dat moet de speler vervolgens invullen in de game als een soortvan authenticatie. De gemaakte keuzes worden dan gekoppeld aan die identifier
 
 ### Website
-
 Voor de website gebruiken we het "VueJS" framework aangezien Thomas Berrens daar het meest ervaring in heeft, VueJS maakt het mogelijk om snel websites te maken op een gemakkelijke manier.
 
 #### CSS
 We gebruiken "TailwindCSS" als extra CSS zodat wegemakkelijk & snel uitgebreide CSS kunnen maken voor de website. 
 -- komt nog
+
+### REST Api
+Voor de REST Api maken we gebruik van "Spring Boot", dat is een framework wat het heel gemakkelijk maakt om data binnen te halen & op te slaan in de database. Voorderest maakt Spring Boot het ook heel makkelijk om naar http(s) requests te verwerken (ook wel endpoints genoemd) Spring Boot gebruikt Java dus in die taal is de REST Api ook geschreven.
+
+#### Database
+Als database maken we gebruik van "MariaDB", MariaDB is een versie van MySQL maar dan met backwards compatibality en een paar extra features; ook word MariaDB standaard meegeleverd bij het Spring Boot framework
 
 
 
