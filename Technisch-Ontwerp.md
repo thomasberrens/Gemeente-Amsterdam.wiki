@@ -55,7 +55,7 @@ Voor de REST Api maken we gebruik van "Spring Boot", dat is een framework wat he
 Als database maken we gebruik van "MariaDB", MariaDB is een versie van MySQL maar dan met backwards compatibality en een paar extra features; ook word MariaDB standaard meegeleverd bij het Spring Boot framework
 
 
-### Game communication with Rest API
+### Game communication met REST API
 ```mermaid
 flowchart TB
     A[Player Starts Game] --> B[Player Fills in PlayerIdentifier]
@@ -67,4 +67,15 @@ flowchart TB
     G --> E
 ```
 
+### Website 
+```mermaid
+flowchart TB
+    H[Admin Accesses Dashboard Panel] --> I[Admin Sees All Player Names]
+    I --> J[Admin Clicks on a Player]
+    J --> K[Admin Sees List of Games Played by Player]
+    K --> L[Admin Clicks on a Game]
+    L --> M[Admin Sees Graph Based on Score of Choices]
+    M --> N[Admin Hovers Over Data Point ]
+    N --> O[Admin Sees Choice & Scenario Information]
+```
 
