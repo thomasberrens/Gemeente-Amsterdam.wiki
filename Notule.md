@@ -72,11 +72,22 @@
 - Afspraken maken en rolverdeling.
 - Beginnen aan een shippable prototype.
 
-### Sprint 2 (06/04/2023) (hier moet nog de planning komen die er was voor sprint 2)
+### Sprint 2 (06/04/2023)
+- Scenario's toevoegen.
+- Scriptable Objects (ipv Scenes switchen).
+- Dialoog Functioneel maken.
+- Keuzes toevoegen.
+- Score toevoegen.
+- Audio toevoegen.
+- Animaties toevoegen.
+- Art toevoegen.
+- User stories toevoegen.
 
 ### Sprint 3 (08/05/2023)
-
-
+- Unity project omzetten naar WebGL.
+- Game meer responsive maken.
+- Minder content toevoegen en meer kwaliteit.
+- Analytics toevoegen 
 
 ## Sprint Refinement
 ### Sprint 1 (06/04/2023)
