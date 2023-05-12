@@ -86,8 +86,9 @@
 ### Sprint 3 (08/05/2023)
 - Unity project omzetten naar WebGL.
 - Game meer responsive maken.
-- Minder content toevoegen en meer kwaliteit.
-- Analytics toevoegen 
+- Content toevoegen en meer kwaliteit opleveren.
+- Analytics toevoegen.
+- Game meer levendiger maken.
 
 ## Sprint Refinement
 ### Sprint 1 (06/04/2023)
