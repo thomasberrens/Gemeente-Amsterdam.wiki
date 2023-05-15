@@ -74,12 +74,11 @@ class Snake {
 - Functie parameters/argumenten zijn altijd camelCase ![camelCase](https://i.gyazo.com/53be6dbf443ce6c6433ea83c66f5d93e.png)
 
 ## Code conventions Gemeente-Amsterdam-Website
-- Class namen zijn PascalCase ![PascalCase](https://i.gyazo.com/0884e01c61596c27de09e5ed7d741a89.png)
-- Variabelen zijn altijd camelCase ![camelCase](https://i.gyazo.com/5bbb0196fd890119914808eedf3a9f59.png)
+
 - Functie namen zijn altijd camelCase ![camelCase](https://i.gyazo.com/4d9a804ac8563c89ecb9fe9c229cdd5b.png)
 
 ## Code name conventions Gemeente-Amsterdam-Website
-- Class namen zijn PascalCase ![PascalCase](https://i.gyazo.com/894a35c0e3e6601344ba89723a702c43.png)
-- Variabelen zijn altijd camelCase ![camelCase](https://i.gyazo.com/e3522865d17f81907f328572776288eb.png)
+- Class namen zijn PascalCase ![PascalCase](https://i.gyazo.com/0884e01c61596c27de09e5ed7d741a89.png)
+- Variabelen zijn altijd camelCase ![camelCase](https://i.gyazo.com/5bbb0196fd890119914808eedf3a9f59.png)
 - Functie namen zijn altijd camelCase ![camelCase](https://i.gyazo.com/fdd91639373fcb80c99cd03070f358ef.png)
 - Functie parameters/argumenten zijn altijd camelCase ![camelCase](https://i.gyazo.com/2406cdd7ff7ac4353d426e6abbe97506.png)
