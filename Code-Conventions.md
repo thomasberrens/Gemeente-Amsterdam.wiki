@@ -74,7 +74,14 @@ class Snake {
 - Functie parameters/argumenten zijn altijd camelCase ![camelCase](https://i.gyazo.com/53be6dbf443ce6c6433ea83c66f5d93e.png)
 
 ## Code conventions Gemeente-Amsterdam-Website
-
+- DRY (Don't Repeat Yourself). Code moet herhaalbaar geschreven worden.
+- KISS (Keep It Simple, Stupid). Maak je code niet te ingewikkeld.
+- Open Closed Principal. Code zou open moeten zijn voor uitbreiding, maar gesloten voor verandering. 
+- Single Responsibility: Dit houdt in dat een klasse of functie slechts één duidelijke verantwoordelijkheid zou moeten hebben binnen een applicatie of systeem. Dit maakt het makkelijker om code te begrijpen, aan te passen en te onderhouden.
+- Er hoeft niet gelet te worden op access modifiers van private/public functies/variabelen.
+- Classes moeten geprogrammeerd worden in "TypeScript" (geen JavaScript)
+- Er mag geen gebruik worden gemaakt van het "Any" datatype.
+- Commenten is niet verplicht maar wel aangeraden voor complexere code (bijvoorbeeld rekensommen)
 
 
 ## Code name conventions Gemeente-Amsterdam-Website
