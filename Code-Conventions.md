@@ -75,10 +75,10 @@ class Snake {
 
 ## Code conventions Gemeente-Amsterdam-Website
 
-- Functie namen zijn altijd camelCase ![camelCase](https://i.gyazo.com/4d9a804ac8563c89ecb9fe9c229cdd5b.png)
+
 
 ## Code name conventions Gemeente-Amsterdam-Website
 - Class namen zijn PascalCase ![PascalCase](https://i.gyazo.com/0884e01c61596c27de09e5ed7d741a89.png)
 - Variabelen zijn altijd camelCase ![camelCase](https://i.gyazo.com/5bbb0196fd890119914808eedf3a9f59.png)
-- Functie namen zijn altijd camelCase ![camelCase](https://i.gyazo.com/fdd91639373fcb80c99cd03070f358ef.png)
+- Functie namen zijn altijd camelCase ![camelCase](https://i.gyazo.com/4d9a804ac8563c89ecb9fe9c229cdd5b.png)
 - Functie parameters/argumenten zijn altijd camelCase ![camelCase](https://i.gyazo.com/2406cdd7ff7ac4353d426e6abbe97506.png)
