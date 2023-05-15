@@ -2,6 +2,8 @@
 
 Deze gitflow geld voor zowel de artists als developers.
 
+## Gitflow "Gemeente-Amsterdam" repository:
+
 - Een branch wordt aangegeven als “feature/userStoryName{-extension}”. {-extension} is optioneel en de {, } moet worden weggehaald.
 - Als er aan een to-do voor user story gewerkt gaat worden wordt er een branch voor aangemaakt.
 - Zodra er art in Unity geimplementeerd moet worden, word er samen gewerkt met een developer om de art het best te implementeren.
