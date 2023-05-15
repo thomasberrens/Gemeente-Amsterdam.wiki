@@ -1,4 +1,4 @@
-### Code conventions:
+### Code conventions Gemeente-Amsterdam repository:
 - DRY (Don't Repeat Yourself). Code moet herhaalbaar geschreven worden.
 - KISS (Keep It Simple, Stupid). Maak je code niet te ingewikkeld.
 - Open Closed Principal. Code zou open moeten zijn voor uitbreiding, maar gesloten voor verandering. 
@@ -43,7 +43,7 @@ class Snake {
 }
 ```
 
-### Code name conventions:
+### Code name conventions Gemeente-Amsterdam repository:
 - Class namen zijn PascalCase.
 ![PascalCase](https://i.gyazo.com/894a35c0e3e6601344ba89723a702c43.png)
 - “public” variabels geven we aan in PascalCase en worden aangestuurd door een C# property (get/set).
@@ -57,3 +57,13 @@ class Snake {
 - Commenten is niet verplicht maar wel aangeraden voor complexere code (bijvoorbeeld rekensommen)
 - Het gebruik van attributen: Bij het gebruik van een variables waar je meerdere attributen hebt zoals: [SerializableField, Tooltip, HideInInspector] kan je deze op één line zetten. 
 ![Attributes](https://i.gyazo.com/4f2b6f42e20562aadca9910111bc056e.png)
+
+## Code conventions Gemeente-Amsterdam-API
+
+## Code name conventions Gemeente-Amsterdam-API
+
+## Code conventions Gemeente-Amsterdam-Website
+
+## Code name conventions Gemeente-Amsterdam-Website
+
+
