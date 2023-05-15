@@ -25,6 +25,6 @@ Deze gitflow geld voor zowel de artists als developers.
 
 - Een branch wordt aangegeven als “feature/userStoryName{-extension}”. {-extension} is optioneel en de {, } moet worden weggehaald.
 - Als er aan een to-do van een user story gewerkt gaat worden wordt er een branch voor aangemaakt.
-- Branches worden gemerged met de master branch als de branch getest is & voldoet aan de code conventions voor de Gemeente-Amsterdam-Website (insert link).
+- Branches worden gemerged met de master branch als de branch getest is & voldoet aan de code conventions voor de [Gemeente-Amsterdam-Website](https://github.com/thomasberrens/Gemeente-Amsterdam/wiki/Code-Conventions#code-conventions-gemeente-amsterdam-website).
 - Branches worden gemerged via een pull-request, pull-requests worden door Thomas Berrens nagekeken & gemerged (ook als Thomas Berrens zelf aan de branch heeft gewerkt)
 - Kleine hotfixes mogen direct naar master worden gepushed, hotfixes zijn meestal weinig tot geen code aanpassingen.
