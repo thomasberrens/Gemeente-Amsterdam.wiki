@@ -1,8 +1,10 @@
-## Github
+# Github
 
 Deze gitflow geld voor zowel de artists als developers.
 
 ## GitFlow "Gemeente-Amsterdam" repository:
+
+Dit is de repository voor het unity project.
 
 - Een branch wordt aangegeven als “feature/userStoryName{-extension}”. {-extension} is optioneel en de {, } moet worden weggehaald.
 - Als er aan een to-do van een user story gewerkt gaat worden wordt er een branch voor aangemaakt.
