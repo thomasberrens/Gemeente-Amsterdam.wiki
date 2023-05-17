@@ -1,5 +1,3 @@
-# Github
-
 Deze gitflow geld voor zowel de artists als developers.
 
 ## GitFlow "Gemeente-Amsterdam" repository:
