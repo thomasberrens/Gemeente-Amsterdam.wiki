@@ -48,6 +48,10 @@
 - Resultaten goed laten zien van de antwoorden die de speler kiest.
 - Audio.
 - Documentatie verder uitbreiden.
+- Een WebGL build maken.
+- Een website voor de "admins" van de game, waar zij de resultaten van spelers kunnen bekijken.
+- Game levendiger maken.
+
 
 ## Sprint Review
 ### Sprint 1
@@ -89,6 +93,9 @@
 - Content toevoegen en meer kwaliteit opleveren.
 - Analytics toevoegen.
 - Game meer levendiger maken.
+- Resultaten van de speler op een betere manier laten zien.
+- Website maken voor de "admins".
+- Database om spelers en games in op te slaan
 
 ## Sprint Refinement
 ### Sprint 1 (06/04/2023)
@@ -104,5 +111,6 @@
 - We willen de game meer levendig maken.
 - We willen meer datalek scenarios toevoegen.
 - We willen dat de game kan runnen via WebGL
+- We willen direct nadat de speler een keuze heeft gemaakt uitleggen waarom het een goede / slechte keuze is.
 
 
