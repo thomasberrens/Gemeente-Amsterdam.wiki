@@ -103,7 +103,6 @@
 - We hebben besloten om deze sprint voornamelijk te focussen op zoveel mogelijk scenario's te maken zodat er meer content is in de game. Om deze reden hebben we ook een TODO gemaakt (als soortvan optimalisatie) om scenario's te kunnen maken via scriptable objects in plaats van scenes. 
 - Code documenteren (functie beschrijvingen maken)
 - Subtasks introduceren voor TODO's'
-- .meta files includen in de .gitignore om onnodige merge errors te voorkomen.
 
 ### Sprint 2 (26/04/2023)
 - We willen graag een website maken waar de beheerders de resultaten kunnen inzien van de spelers.
