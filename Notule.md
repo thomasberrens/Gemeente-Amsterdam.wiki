@@ -95,7 +95,7 @@
 - Game meer levendiger maken.
 - Resultaten van de speler op een betere manier laten zien.
 - Website maken voor de "admins".
-- Database om spelers en games in op te slaan
+- Database maken om spelers en games in op te slaan
 
 ## Sprint Refinement
 ### Sprint 1 (06/04/2023)
