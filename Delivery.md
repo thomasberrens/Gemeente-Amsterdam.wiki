@@ -1,4 +1,4 @@
-## Handleiding configureren en opzetten van de game.
+# Handleiding configureren en opzetten van de game.
 
 ## Benodigdheden:
 
@@ -65,5 +65,6 @@ Dit is het wachtwoord waarmee u kunt inloggen op de website.
 
 ### server.port
 Dit is het poort waarop de server draait. Let op! Het poort moet toegankelijk & vrij zijn op het netwerk.
+
 
 
