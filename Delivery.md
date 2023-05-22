@@ -1,6 +1,6 @@
 # Handleiding configureren en opzetten van de game.
 
-## Benodigdheden:
+## Benodigheden:
 
 * WinRar - https://www.win-rar.com/postdownload.html?&L=0 
 
