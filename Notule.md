@@ -96,6 +96,8 @@
 - Resultaten van de speler op een betere manier laten zien.
 - Website maken voor de "admins".
 - Database maken om spelers en games in op te slaan.
+- Game, Website en backend volledig opleverbaar maken.
+- Handleiding maken over hoe je scenarios kan configureren.
 
 
 # Sprint Refinement
