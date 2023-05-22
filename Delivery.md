@@ -29,5 +29,10 @@ Het is mogelijk om andere services (zoals Microsoft Azure) te gebruiken om de Re
 https://www.youtube.com/watch?v=ry7CNVKwcgQ
 
 
+## Configuraties.
+
+### Server
+In het mapje van de server kunt u de volgende bestanden vinden: (files)[https://i.gyazo.com/44236900539b56d1870d5adad4b898d0.png]
+
 
 
