@@ -13,7 +13,7 @@
 * WebGL Build - https://github.com/thomasberrens/Gemeente-Amsterdam/releases/tag/v1.0.0 (Kies "WebGL.rar") **(VEREIST)**
 
 ### Website:
-* Node.js - https://nodejs.org/en/download (Kies degene voor uw besturings systeem) (Enkel nodig als u de website zelf wilt builden)
+* Node.js - https://nodejs.org/en/download (Kies degene voor uw besturings systeem) (Enkel nodig als u de website zelf wilt aanpassen/builden)
 * Servez - https://github.com/greggman/servez/releases/tag/v1.11.0 (Kies degene voor uw besturings systeem) **(VEREIST)**
 * Website Build - https://github.com/thomasberrens/Gemeente-Amsterdam-Website/releases/tag/v1.0.0 (Kies "Website.rar") **(VEREIST)**
 
