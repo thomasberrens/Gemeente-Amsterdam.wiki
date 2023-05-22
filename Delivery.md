@@ -32,7 +32,9 @@ https://www.youtube.com/watch?v=ry7CNVKwcgQ
 ## Configuraties.
 
 ### Server
-In het mapje van de server kunt u de volgende bestanden vinden: ![files](https://i.gyazo.com/44236900539b56d1870d5adad4b898d0.png). Zodra u het mapje "config" opent ziet u het volgende: ![config](https://i.gyazo.com/d9f1f0d36fe1de564c586ba2e28efe8c.png). de "application.properties" is een tekst bestandje waar configuraties in staat, u kunt het openen met verschillende tekst-editors zoals WordPad Kladblok en NotePad++.
+In het mapje van de server kunt u de volgende bestanden vinden: ![files](https://i.gyazo.com/44236900539b56d1870d5adad4b898d0.png). 
+
+Zodra u het mapje "config" opent ziet u het volgende: ![config](https://i.gyazo.com/d9f1f0d36fe1de564c586ba2e28efe8c.png). de "application.properties" is een tekst bestandje waar configuraties in staat, u kunt het openen met verschillende tekst-editors zoals WordPad Kladblok en NotePad++.
 
 
 
