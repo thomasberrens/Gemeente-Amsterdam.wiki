@@ -41,7 +41,7 @@ de "application.properties" is een tekst bestandje waar configuraties in staat, 
 Zodra u application.properties opent ziet u dit:
 ![settings](https://i.gyazo.com/b7fa3e619843185531f4765e2c8ac28b.png)
 
-Hierin kunt u verschillende dingen aanpassen, het belangrijkste is "spring.datasource.url", "spring.datasource.username", "spring.datasource.password", "admin.email", "admin.password" en "server.port"
+Hierin kunt u verschillende configuraties aanpassen, het belangrijkste is "spring.datasource.url", "spring.datasource.username", "spring.datasource.password", "admin.email", "admin.password" en "server.port"
 
 ### spring.datasource.url
 
