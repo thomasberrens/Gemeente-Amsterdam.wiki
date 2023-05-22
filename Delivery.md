@@ -23,9 +23,9 @@ Het is mogelijk om andere services (zoals Microsoft Azure) te gebruiken om de Re
 
 
 
-### Hoe te installeren?
+## Hoe te installeren?
 
-## Video Tutorial:
+### Video Tutorial:
 https://www.youtube.com/watch?v=ry7CNVKwcgQ
 
 
