@@ -53,20 +53,20 @@
 - Game levendiger maken.
 
 
-## Sprint Review
-### Sprint 1
+# Sprint Review
+## Sprint 1
 - Klant was enthousiast over de game en over de art stijl.
 - Als je een foute keuze zou maken bij een scenario, zou er nog een scenario moeten kunnen komen hoe je deze fout gaat oplossen.
 - Voice over bij de teksten als we genoeg tijd hebben maar ze waren ook fan van de tekst.
 
-### Sprint 2
+## Sprint 2
 - De klant vroeg of er meer scenarios over datalekken in de game kan komen.
 - De klant was tevreden over dat ze de scenarios zelf kunnen aanpassen & toevoegen.
 - De klant wilt dat de game op web gespeeld kan worden.
 - De klant vroeg of we het mogelijk kunnen maken dat zij de keuzes van de spelers kunnen terug zien.
 
-## Sprint Planning
-### Sprint 1 (21/03/2023) 
+# Sprint Planning
+## Sprint 1 (21/03/2023) 
 - Bedenken en uitwerken concept.
 - Style kiezen door middel van mockups, schetsen, moodboard, environment, style guides, persona.
 - Github opzetten met benodigde .gitignore file.
@@ -76,7 +76,7 @@
 - Afspraken maken en rolverdeling.
 - Beginnen aan een shippable prototype.
 
-### Sprint 2 (06/04/2023)
+## Sprint 2 (06/04/2023)
 - Scenario's toevoegen.
 - Scriptable Objects (ipv Scenes switchen).
 - Dialoog Functioneel maken.
@@ -87,7 +87,7 @@
 - Art toevoegen.
 - User stories toevoegen.
 
-### Sprint 3 (08/05/2023)
+## Sprint 3 (08/05/2023)
 - Unity project omzetten naar WebGL.
 - Game meer responsive maken.
 - Content toevoegen en meer kwaliteit opleveren.
@@ -95,16 +95,17 @@
 - Game meer levendiger maken.
 - Resultaten van de speler op een betere manier laten zien.
 - Website maken voor de "admins".
-- Database maken om spelers en games in op te slaan
+- Database maken om spelers en games in op te slaan.
 
-## Sprint Refinement
-### Sprint 1 (06/04/2023)
+
+# Sprint Refinement
+## Sprint 1 (06/04/2023)
 - Na feedback van de klant hebben we besloten om een userstory aan te maken voor audio in de game.
 - We hebben besloten om deze sprint voornamelijk te focussen op zoveel mogelijk scenario's te maken zodat er meer content is in de game. Om deze reden hebben we ook een TODO gemaakt (als soortvan optimalisatie) om scenario's te kunnen maken via scriptable objects in plaats van scenes. 
 - Code documenteren (functie beschrijvingen maken)
 - Subtasks introduceren voor TODO's'
 
-### Sprint 2 (26/04/2023)
+## Sprint 2 (26/04/2023)
 - We willen graag een website maken waar de beheerders de resultaten kunnen inzien van de spelers.
 - We willen een soortvan authenticatie maken voor als de game opstart zodat een game die gespeeld is terug te koppelen valt aan een speler.
 - We willen de game meer levendig maken.
