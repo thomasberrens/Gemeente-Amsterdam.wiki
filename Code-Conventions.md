@@ -1,4 +1,4 @@
-### Code conventions Gemeente-Amsterdam repository:
+## Code conventions Gemeente-Amsterdam repository:
 - DRY (Don't Repeat Yourself). Code moet herhaalbaar geschreven worden.
 - KISS (Keep It Simple, Stupid). Maak je code niet te ingewikkeld.
 - Open Closed Principal. Code zou open moeten zijn voor uitbreiding, maar gesloten voor verandering. 
@@ -44,7 +44,7 @@ class Snake {
 }
 ```
 
-### Code name conventions Gemeente-Amsterdam repository:
+## Code name conventions Gemeente-Amsterdam repository:
 - Class namen zijn PascalCase.
 ![PascalCase](https://i.gyazo.com/894a35c0e3e6601344ba89723a702c43.png)
 - “public” variabels geven we aan in PascalCase en worden aangestuurd door een C# property (get/set).
