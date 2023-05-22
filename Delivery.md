@@ -43,7 +43,7 @@ Zodra u application.properties opent ziet u dit:
 
 Hierin kunt u verschillende dingen aanpassen, het belangrijkste is "spring.datasource.url", "spring.datasource.username", "spring.datasource.password", "admin.email", "admin.password" en "server.port"
 
-**spring.datasource.url**
+#### spring.datasource.url
 
 Dit staat voor de link naar de database en de link is met deze syntax opgebouwd: {sqldriver}:{sqlType}://{databaseUrl}/{database}
 
