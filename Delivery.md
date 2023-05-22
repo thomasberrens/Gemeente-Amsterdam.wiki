@@ -2,6 +2,8 @@
 
 ## Benodigdheden:
 
+* WinRar - https://www.win-rar.com/postdownload.html?&L=0 
+
 ### Rest API:
 * Java 17 - https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html (Kies degene voor uw besturings systeem) **(VEREIST)**
 * XAMPP - https://www.apachefriends.org/download.html (Kies degene voor uw besturings systeem) **(VEREIST)**
