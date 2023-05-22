@@ -1,5 +1,7 @@
 ## Standup/Standdown
 
+Onze daily standups en standowns zijn te vinden via [deze](https://docs.google.com/document/d/1bj0T-QGxupQopTXZVdy4EwZihh783rVpBIlI-6KM3hI/edit?usp=sharing) link.
+
 ## Sprint Retrospective
 
 ### Sprint 1:
