@@ -43,5 +43,14 @@ Zodra u application.properties opent ziet u dit:
 
 Hierin kunt u verschillende dingen aanpassen, het belangrijkste is "spring.datasource.url", "spring.datasource.username", "spring.datasource.password", "admin.email", "admin.password" en "server.port"
 
+**spring.datasource.url**
+
+Dit staat voor de link naar de database en de link is met deze syntax opgebouwd: {sqldriver}:{sqlType}://{databaseUrl}/{database}
+
+In dit geval is het: jdbc:mariadb://localhost:3306/amsterdam_api_local.
+
+jdbc staat voor de SQL Driver die gebruikt word, ik raad het aan om altijd jdbc te gebruiken. MariaDB word gebruikt als database (een versie gebaseerd op MySQL). De database url (in dit geval) is localhost:3306, U kunt dit zorgeloos veranderen zolang de url maar verwijst naar de host van de database. Als laatst ziet u "amsterdam_api_local", dit is de naam van de database waar alle data in word opgeslagen. Dit kunt u ook zorgeloos veranderen, maar de database moet wel bestaan als u de server opstart!
+
+
 
 
