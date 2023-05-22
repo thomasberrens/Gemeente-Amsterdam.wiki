@@ -112,5 +112,5 @@
 - We willen meer datalek scenarios toevoegen.
 - We willen dat de game kan runnen via WebGL
 - We willen direct nadat de speler een keuze heeft gemaakt uitleggen waarom het een goede / slechte keuze is.
-
+- Definition of Done uitbreiden om duidelijker te maken wanneer iets af is.
 
