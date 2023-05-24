@@ -7,9 +7,9 @@ Er is een spelfout in een van de scenario's. Bij de mail scenario staat er geach
 User Experience: 
 Het idee is leuk en het is makkelijk te begrijpen. Je gaat er geen probleem mee hebben om het op een oudere laptop/pc te runnen. Maar ik ervaar stijlbreuk bij de art,
 bijv: 
-- bij de ene achtergrond is het clean en geen sprake van outlines. 
-- bij de andere is er (een andere kleur) line art.
-- de andere achtergronden hebben er bruine(?) potlood brush lijnen om de objecten heen.
+bij de ene achtergrond is het clean en geen sprake van outlines. 
+bij de andere is er (een andere kleur) line art.
+de andere achtergronden hebben er bruine(?) potlood brush lijnen om de objecten heen.
 
 Animaties: Vrij choppy/ makkelijke animaties.
 
@@ -52,3 +52,11 @@ Leuke animaties, kopje koffie was m’n favoriet.
 
 Menu Navigatie: 
 Clean menu.
+
+## Feedback implementaties
+
+- Replay button (Scenario's kunnen opnieuw afgespeeld worden.)
+- Audio settings aanpasbaar gemaakt
+- Cutscenes opnieuw gemaakt waar characters minder stijf zijn.
+- Mail scenario waar geachtige staat hoort niet geachte te zijn omdat het de bedoeling is dat het fout gespeld is omdat het een phising mail is.
+- De + en - icon's die afleidend waren alsof het buttons waren zijn verwijderd.
