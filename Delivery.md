@@ -5,19 +5,19 @@
 * WinRar - https://www.win-rar.com/postdownload.html?&L=0 
 
 ### Rest API:
-* Java 17 - https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html (Kies degene voor uw besturings systeem) **(VEREIST)**
-* XAMPP - https://www.apachefriends.org/download.html (Kies degene voor uw besturings systeem) **(VEREIST)**
-* ServerHandler - https://github.com/thomasberrens/Gemeente-Amsterdam-API/releases/tag/v1.0.0 (Kies "Server.rar") **(VEREIST)**
+* **(VEREIST)** Java 17 - https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html (Kies degene voor uw besturings systeem)
+* **(VEREIST)** XAMPP - https://www.apachefriends.org/download.html (Kies degene voor uw besturings systeem)
+* **(VEREIST)** ServerHandler - https://github.com/thomasberrens/Gemeente-Amsterdam-API/releases/tag/v1.0.0 (Kies "Server.rar")
 
 ### Game:
 * Unity Hub - https://unity.com/download (Kies degene voor uw besturings systeem) (Enkel nodig als je de game zelf nog wilt aanpassen/builden)
 * Unity 2022.2.6f1 - https://unity.com/releases/editor/whats-new/2022.2.6 (Kies degene voor uw besturings systeem) (Enkel nodig als je de game zelf nog wilt aanpassen/builden)
-* WebGL Build - https://github.com/thomasberrens/Gemeente-Amsterdam/releases/tag/v1.0.0 (Kies "WebGL.rar") **(VEREIST)**
+* **(VEREIST)** WebGL Build - https://github.com/thomasberrens/Gemeente-Amsterdam/releases/tag/v1.0.0 (Kies "WebGL.rar")
 
 ### Website:
 * Node.js - https://nodejs.org/en/download (Kies degene voor uw besturings systeem) (Enkel nodig als u de website zelf wilt aanpassen/builden)
-* Servez - https://github.com/greggman/servez/releases/tag/v1.11.0 (Kies degene voor uw besturings systeem) **(VEREIST)**
-* Website Build - https://github.com/thomasberrens/Gemeente-Amsterdam-Website/releases/tag/v1.0.0 (Kies "Website.rar") **(VEREIST)**
+* **(VEREIST)** Servez - https://github.com/greggman/servez/releases/tag/v1.11.0 (Kies degene voor uw besturings systeem)
+* **(VEREIST)** Website Build - https://github.com/thomasberrens/Gemeente-Amsterdam-Website/releases/tag/v1.0.0 (Kies "Website.rar")
 
 Het is mogelijk om andere services (zoals Microsoft Azure) te gebruiken om de Rest API / Website te deployen, zolang de website maar HTTPS ondersteund.
 
