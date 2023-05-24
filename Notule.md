@@ -116,3 +116,4 @@ Onze daily standups en standowns zijn te vinden via [deze](https://docs.google.c
 - We willen meer datalek scenarios toevoegen.
 - We willen dat de game kan runnen via WebGL
 - We willen direct nadat de speler een keuze heeft gemaakt uitleggen waarom het een goede / slechte keuze is.
+- We willen verschillende usertests gaan doen zodat we kunnen kijken wat een gebruiker ervaart terwijl ze onze game spelen.
