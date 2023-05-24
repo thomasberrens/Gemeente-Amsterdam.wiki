@@ -20,7 +20,7 @@ UI kruis, min weg halen of clickable maken.
 Tekst van de medewerkers is vaag in credits.
 Replay button voor cutscenes om het opnieuw af te spelen.
 
-## Bob Hoogenboom
+## Bob Hoogenboom (Developer)
 
 User Interface: 
 Veel verschillende groottes van fonts zorg dat dit wel hetzelfde is over de hele UI soms leidde het een beetje af of was het net iet gecentreerd.
@@ -39,7 +39,7 @@ de terug knop was een beetje raar. Ik zag dat de UI een soort ‘windows error m
 ook zoals ik al zei bij de user interface is er veel verschillende (groottes) qua fonts.veel elements een beetje off-center of lijken off-center. 
 de klik audio mag wel ietsje zachter.
 
-## Nacef el Ajami
+## Nacef el Ajami (Artist)
 
 User Interface: Duidelijk
 
