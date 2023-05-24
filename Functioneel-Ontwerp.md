@@ -71,12 +71,6 @@ Administrators moeten gebruikers die de game willen spelen een identifier geven 
 
 ## 4. Rest API
 
-### 4.1 Database
-
-De data die we opslaan komt terecht in een database.
-
-### 4.2 Communicatie
-
-De communicatie naar en van de REST api word gedaan door middel van "JSON".
+De Rest API word gebruikt als communicatie middel tussen de game en website, 
 
 
