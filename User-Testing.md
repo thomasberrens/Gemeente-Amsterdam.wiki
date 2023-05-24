@@ -8,7 +8,7 @@ User Experience:
 Het idee is leuk en het is makkelijk te begrijpen. Je gaat er geen probleem mee hebben om het op een oudere laptop/pc te runnen. Maar ik ervaar stijlbreuk bij de art,
 bijv: 
 - bij de ene achtergrond is het clean en geen sprake van outlines. 
-- bij de andere is er (een andere kleur) line art
+- bij de andere is er (een andere kleur) line art.
 - de andere achtergronden hebben er bruine(?) potlood brush lijnen om de objecten heen.
 
 Animaties: Vrij choppy/ makkelijke animaties.
