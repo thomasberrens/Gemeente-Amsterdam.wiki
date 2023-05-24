@@ -25,18 +25,18 @@ User Interface:
 Veel verschillende groottes van fonts zorg dat dit wel hetzelfde is over de hele UI soms leidde het een beetje af of was het net iet gecentreerd.
 
 User Experience: 
-ik ben zelf een langzame lezer dus een optie om de dialoog op mijn eigen speed te lezen en dan zelf handmatig door te klikken zou heel fijn zijn. de tijd om te lezen was persoonlijk voor mij net iets te kort.
+Ik ben zelf een langzame lezer dus een optie om de dialoog op mijn eigen speed te lezen en dan zelf handmatig door te klikken zou heel fijn zijn. De tijd om te lezen was persoonlijk voor mij net iets te kort.
 
 Animaties: 
-vond ze vrij stijf. de animaties die ik kreeg waren ook een beetje onduidelijk. ik zag bijvoorbeeld met de code invoeren niet echt 100% wat er nou gaande was. ook particle animaties waren op 1 set trail. duidelijk een repeating trail. 
+Vond ze vrij stijf. De animaties die ik kreeg waren ook een beetje onduidelijk. Ik zag bijvoorbeeld met de code invoeren niet echt 100% wat er nou gaande was. Ook particle animaties waren op 1 set trail. Het is duidelijk een repeating trail. 
 
 Speelbaar op verschillende platformen: 
 Goed speelbaar op de webpagina.
 
 Menu Navigatie: 
-de terug knop was een beetje raar. Ik zag dat de UI een soort ‘windows error message’ moest voorstellen maar dan klik je het vaak weg met het + icoontje of het - icoontje maar die werkte niet.
-ook zoals ik al zei bij de user interface is er veel verschillende (groottes) qua fonts.veel elements een beetje off-center of lijken off-center. 
-de klik audio mag wel ietsje zachter.
+De terug knop was een beetje raar. Ik zag dat de UI een soort ‘windows error message’ moest voorstellen maar dan klik je het vaak weg met het + icoontje of het - icoontje maar die werkte niet.
+Ook zoals ik al zei bij de user interface is er veel verschillende (groottes) qua fonts. Er zijn veel elements een beetje off-center of lijken off-center. 
+De klik audio mag wel ietsje zachter.
 
 ## Nacef el Ajami (Artist)
 
