@@ -2,7 +2,7 @@
 
 ## Benodigheden:
 
-* WinRar - https://www.win-rar.com/postdownload.html?&L=0 
+* **(VEREIST)** WinRar - https://www.win-rar.com/postdownload.html?&L=0 
 
 ### Rest API:
 * **(VEREIST)** Java 17 - https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html (Kies degene voor uw besturings systeem)
