@@ -1,17 +1,16 @@
-
 ## Faye den Hartog (Artist)
 
 User Interface: 
-beetje saaie UI,  er had wat meer mee gedaan kunnen worden.
-scenario mail geachtige veranderen naar Geachte
+Beetje saaie UI,  er had wat meer mee gedaan kunnen worden.
+Er is een spelfout in een van de scenario's. Bij de mail scenario staat er geachtige maar dat moet geachte.
 
 User Experience: 
 Het idee is leuk en het is makkelijk te begrijpen. Je gaat er geen probleem mee hebben om het op een oudere laptop/pc te runnen. Maar ik ervaar stijlbreuk bij de art,
 bijv: bij de ene achtergrond is het clean en geen sprake van outlines. 
-bij de andere is er (een andere kleur) lineart
+bij de andere is er (een andere kleur) line art
 en de andere achtergronden hebben er bruine(?) potlood brush lijnen om de objecten heen.
 
-Animaties: vrij choppy/ makkelijke animaties
+Animaties: vrij choppy/ makkelijke animaties.
 
 Speelbaar op verschillende platformen: ik zie dit als een webpage game die zowel als op pc gespeeld kan worden als op de telefoon.
 
@@ -51,4 +50,4 @@ Animaties:
 Leuke animaties, kopje koffie was m’n favoriet.
 
 Menu Navigatie: 
-Clean menu
+Clean menu.
