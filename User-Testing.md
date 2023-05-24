@@ -41,10 +41,14 @@ de klik audio mag wel ietsje zachter.
 
 ## Nacef el Ajami (Artist)
 
-User Interface: Duidelijk
+User Interface: 
+De UI is duidelijk en ik kan me goed overal in navigeren.
 
-User Experience: Ik kon niet op mijn eigen snelheid lezen, de text skipt automatisch.
+User Experience:
+Ik kon niet op mijn eigen snelheid lezen, de text skipt automatisch. 
 
-Animaties: Leuke animaties, kopje koffie was m’n favoriet.
+Animaties: 
+Leuke animaties, kopje koffie was m’n favoriet.
 
-Menu Navigatie: clean menu
+Menu Navigatie: 
+Clean menu
