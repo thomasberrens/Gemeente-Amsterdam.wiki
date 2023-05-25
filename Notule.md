@@ -11,6 +11,7 @@ Artists hadden onduidelijkheden over hoe de piggy backing scenario in elkaar moe
 Defne maakt de character animaties voor iedere scenario.
 
 Danielle doet het animeren van de poortjes (piggy backing scenario).
+
 Danielle doet het animeren van het datalek scenario.
 
 Ydnas levert environment van het datalek scenario op.
@@ -18,13 +19,12 @@ Ydnas levert environment van het datalek scenario op.
 
 ### Conclusie:
 Danielle heeft 17-05-2023 het animeren van poortjes af hebben (gelukt)
+
 Danielle heeft 18-05-2023 het animeren van het datalek scenario afhebben (niet gelukt)
 
 Ydnas levert het environment op van het datalek scenario op 17-05-2023 (gelukt)
 
 Defne zou extra tijd nodig hebben om alle character animaties af te hebben, ongeveer een week. (gelukt)
-
-
 
 Kimberley maakt de animatie & dialoog van het bel scenario.
 
