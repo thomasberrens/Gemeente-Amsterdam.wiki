@@ -45,7 +45,7 @@ De klik audio mag wel ietsje zachter.
 
 ## Nacef el Ajami (Artist)
 
-De usertest video 2 is [hier](https://youtu.be/7MT4sgYH7Wc) terug te vinden.
+De usertest video 3 is [hier](https://youtu.be/7MT4sgYH7Wc) terug te vinden.
 
 User Interface: 
 De UI is duidelijk en ik kan me goed overal in navigeren.
