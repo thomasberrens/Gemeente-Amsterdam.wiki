@@ -26,7 +26,61 @@ We hebben prioriteiten opgesteld voor de scenarios die we willen implementeren, 
 Opgestelde deadline alles afhebben: 23/05/2023
 
 ### Terugblik 25/05/2023
-Artists zijn druk bezig met het samenvoegen van de scenarios & animaties, helaas is de deadline van alle scenarios af hebben & opleverbaar niet gehaald.
+Artists zijn druk bezig met het samenvoegen van de scenarios & animaties, helaas is de deadline van alle scenarios af hebb****en & opleverbaar niet gehaald.
+
+## Klanten contact
+
+### Vraag over hoe de game opgeleverd moet worden
+Mail:
+
+Beste Vikaash,
+
+Vandaag heb ik te horen gekregen van mijn team genoten dat het een eis is dat de game speelbaar moet zijn op een website, klopt dit? Voor zover ik uit de presentatie had opgenomen was het een preferentie maar geen eis, de preferentie voor web was zodat het zo snel mogelijk is maar het zal hoogst waarschijnlijk even snel zijn als een game op de computer.
+
+Ik hoop dat ik u voldoende heb geinformeerd over mijn vraag als u nog vragen aan mij heb hoor ik het graag!
+
+Met vriendelijke groet,
+
+Thomas Berrens
+
+Antwoord:
+
+Beste Vikaash,
+
+Vandaag heb ik te horen gekregen van mijn team genoten dat het een eis is dat de game speelbaar moet zijn op een website, klopt dit? Voor zover ik uit de presentatie had opgenomen was het een preferentie maar geen eis, de preferentie voor web was zodat het zo snel mogelijk is maar het zal hoogst waarschijnlijk even snel zijn als een game op de computer.
+
+Ik hoop dat ik u voldoende heb geinformeerd over mijn vraag als u nog vragen aan mij heb hoor ik het graag!
+
+Met vriendelijke groet,
+
+Thomas Berrens
+
+### Tussentijdse oplevering van de game & lijstje scenarios sturen.
+
+Mail:
+
+Beste Vikaash,
+
+Vandaag heb ik te horen gekregen van mijn team genoten dat het een eis is dat de game speelbaar moet zijn op een website, klopt dit? Voor zover ik uit de presentatie had opgenomen was het een preferentie maar geen eis, de preferentie voor web was zodat het zo snel mogelijk is maar het zal hoogst waarschijnlijk even snel zijn als een game op de computer.
+
+Ik hoop dat ik u voldoende heb geinformeerd over mijn vraag als u nog vragen aan mij heb hoor ik het graag!
+
+Met vriendelijke groet,
+
+Thomas Berrens
+
+Antwoord:
+
+Beste Vikaash,
+
+Vandaag heb ik te horen gekregen van mijn team genoten dat het een eis is dat de game speelbaar moet zijn op een website, klopt dit? Voor zover ik uit de presentatie had opgenomen was het een preferentie maar geen eis, de preferentie voor web was zodat het zo snel mogelijk is maar het zal hoogst waarschijnlijk even snel zijn als een game op de computer.
+
+Ik hoop dat ik u voldoende heb geinformeerd over mijn vraag als u nog vragen aan mij heb hoor ik het graag!
+
+Met vriendelijke groet,
+
+Thomas Berrens
+
 
 ## Standup/Standdown
 
