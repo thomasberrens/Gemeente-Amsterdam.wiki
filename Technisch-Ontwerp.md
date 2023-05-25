@@ -34,6 +34,9 @@ Dit is de code van dat algoritme, u kunt het ook vinden in de "ScoreManager" cla
 ![algoritme](https://i.gyazo.com/73fcdef196f27aa09ab9743607ceedd3.png)
 ![highestScoreFunction](https://i.gyazo.com/b9c5ac98d67518b94143548ea8a546f4.png)
 
+We willen de score relatief uitrekenen (van 0 tot 10), dit is de formule om dat te doen:
+![relativeScore](https://i.gyazo.com/1e1ed93906e6a98991433bf81ec96826.png)
+
 
 ## Keuzes van gebruikers opslaan.
 
