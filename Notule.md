@@ -45,15 +45,20 @@ Thomas Berrens
 
 Antwoord:
 
-Beste Vikaash,
+Goedendag Thomas,
 
-Vandaag heb ik te horen gekregen van mijn team genoten dat het een eis is dat de game speelbaar moet zijn op een website, klopt dit? Voor zover ik uit de presentatie had opgenomen was het een preferentie maar geen eis, de preferentie voor web was zodat het zo snel mogelijk is maar het zal hoogst waarschijnlijk even snel zijn als een game op de computer.
+Nee dit klopt niet en jou interpretatie uit de presentatie is inderdaad correct.
+De preferentie is inderdaad een website maar eigenlijk gaat het er gewoon om dat medewerkers er via de computer makkelijk toegang tot hebben/makkelijk er naar toe kunnen. Of dit nou via een website is of app of een game die makkelijk via de pc gespeeld kan worden en ook makkelijk aan de medewerkers voorzien kan worden. Vandaar dat als het alleen een VR game zou zijn dit wat lastiger zou zijn om alle medewerkers hiervan te voorzien aangezien niet elke medewerker een VR bril heeft of er makkelijk toegang tot heeft.
 
-Ik hoop dat ik u voldoende heb geinformeerd over mijn vraag als u nog vragen aan mij heb hoor ik het graag!
 
 Met vriendelijke groet,
 
-Thomas Berrens
+Vikaash (Wikz) Radhakishun
+Regiefunctionaris AVG
+Gezamenlijke Stadsdelen
+
+Gemeente Amsterdam
+M: (+31) 06 28 17 52 21
 
 ### Tussentijdse oplevering van de game & lijstje scenarios sturen.
 
