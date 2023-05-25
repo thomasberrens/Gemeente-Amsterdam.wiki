@@ -15,6 +15,8 @@ Danielle doet het animeren van het datalek scenario.
 
 Ydnas maakt environment van het datalek scenario.
 
+Kimberley maakt de animatie & dialoog van het bel scenario.
+
 We hebben prioriteiten opgesteld voor de scenarios die we willen implementeren, de prioriteiten zijn als volgt:
 
 1. Datalek scenario (aangezien dit een wens van de klant is)
