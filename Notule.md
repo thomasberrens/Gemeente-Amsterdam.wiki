@@ -16,18 +16,7 @@ Danielle doet het animeren van het datalek scenario.
 
 Ydnas levert environment van het datalek scenario op.
 
-
 ### Conclusie:
-Danielle heeft 17-05-2023 het animeren van poortjes af hebben (gelukt)
-
-Danielle heeft 18-05-2023 het animeren van het datalek scenario afhebben (niet gelukt)
-
-Ydnas levert het environment op van het datalek scenario op 17-05-2023 (gelukt)
-
-Defne zou extra tijd nodig hebben om alle character animaties af te hebben, ongeveer een week. (gelukt)
-
-Kimberley maakt de animatie & dialoog van het bel scenario.
-
 We hebben prioriteiten opgesteld voor de scenarios die we willen implementeren, de prioriteiten zijn als volgt:
 
 1. Datalek scenario (aangezien dit een wens van de klant is)
