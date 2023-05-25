@@ -19,10 +19,10 @@ Hier vind je al onze documentatie, design keuzes, flowcharts en nog veel meer.
 
 [Pipeline](https://github.com/thomasberrens/Gemeente-Amsterdam/wiki/Pipeline)
 
-[User Testing]
-
-[Delivery]
-
 [Technisch-Ontwerp](https://github.com/thomasberrens/Gemeente-Amsterdam/wiki/Technisch-Ontwerp)
 
 [Working-as-a-team](https://github.com/thomasberrens/Gemeente-Amsterdam/wiki/Working-as-a-team)
+
+[User Testing](https://github.com/thomasberrens/Gemeente-Amsterdam/wiki/User-Testing)
+
+[Delivery](https://github.com/thomasberrens/Gemeente-Amsterdam/wiki/Delivery)
