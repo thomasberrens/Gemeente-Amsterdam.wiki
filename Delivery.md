@@ -30,7 +30,6 @@ Het is mogelijk om andere services (zoals Microsoft Azure) te gebruiken om de Re
 ### Video Tutorial:
 https://www.youtube.com/watch?v=ry7CNVKwcgQ
 
-
 ## Configuraties.
 
 ### Server
@@ -67,6 +66,12 @@ Dit is het wachtwoord waarmee u kunt inloggen op de website.
 
 ### server.port
 Dit is het poort waarop de server draait. Let op! Het poort moet toegankelijk & vrij zijn op het netwerk.
+
+## Handleiding opzetten van interactable scenarios
+https://www.youtube.com/watch?v=eaw-L90CeT4
+
+## Handleiding opzetten van website
+https://www.youtube.com/watch?v=kmDnwBTbO7k
 
 
 
