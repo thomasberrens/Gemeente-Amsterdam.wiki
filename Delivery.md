@@ -13,7 +13,7 @@
 * Unity Hub - https://unity.com/download (Kies degene voor uw besturings systeem) (Enkel nodig als je de game zelf nog wilt aanpassen/builden)
 * Unity 2022.2.6f1 - https://unity.com/releases/editor/whats-new/2022.2.6 (Kies degene voor uw besturings systeem) (Enkel nodig als je de game zelf nog wilt aanpassen/builden)
 * Game Source - https://github.com/thomasberrens/Gemeente-Amsterdam/releases/tag/v1.0.0 (Kies "Source Code.zip") (Enkel nodig als je de game zelf nog wilt aanpassen/builden)
-* **(VEREIST)** WebGL Build - https://github.com/thomasberrens/Gemeente-Amsterdam/releases/tag/v1.0.0 (Kies "WebGL.rar")
+* **(VEREIST)** WebGL Build - https://github.com/thomasberrens/Gemeente-Amsterdam/releases/tag/v1.0.0 (Kies "SecurityAmsterdam.rar")
 
 ### Website:
 * Node.js - https://nodejs.org/en/download (Kies degene voor uw besturings systeem) (Enkel nodig als u de website zelf wilt aanpassen/builden)
