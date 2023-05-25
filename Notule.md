@@ -2,7 +2,7 @@
 
 ### Reden bespreking: 
 
-Er waren klachten vanuit de developers dat het opleveren van de art heel lang duurt, via deze bespreking wouden we duidelijkheid scheppen over hoelang bepaalde scenarios nog zouden duren voordat het opgeleverd kan worden.
+Er waren klachten vanuit de developers dat het opleveren van de art heel lang duurt, dit gaat volgens de developers stress geven met het optijd implementeren van de scenarios; via deze bespreking wouden we duidelijkheid scheppen over hoelang bepaalde scenarios nog zouden duren voordat het opgeleverd kan worden.
 
 ### Notules:
 
@@ -13,7 +13,18 @@ Defne maakt de character animaties voor iedere scenario.
 Danielle doet het animeren van de poortjes (piggy backing scenario).
 Danielle doet het animeren van het datalek scenario.
 
-Ydnas maakt environment van het datalek scenario.
+Ydnas levert environment van het datalek scenario op.
+
+
+### Conclusie:
+Danielle heeft 17-05-2023 het animeren van poortjes af hebben (gelukt)
+Danielle heeft 18-05-2023 het animeren van het datalek scenario afhebben (niet gelukt)
+
+Ydnas levert het environment op van het datalek scenario op 17-05-2023 (gelukt)
+
+Defne zou extra tijd nodig hebben om alle character animaties af te hebben, ongeveer een week. (gelukt)
+
+
 
 Kimberley maakt de animatie & dialoog van het bel scenario.
 
@@ -22,6 +33,11 @@ We hebben prioriteiten opgesteld voor de scenarios die we willen implementeren, 
 1. Datalek scenario (aangezien dit een wens van de klant is)
 2. Piggy backing scenario
 3. Phishing bel scenario
+
+Opgestelde deadline alles afhebben: 23/05/2023
+
+### Terugblik 25/05/2023
+Artists zijn druk bezig met het samenvoegen van de scenarios & animaties, helaas is de deadline van alle scenarios af hebben & opleverbaar niet gehaald.
 
 ## Standup/Standdown
 
