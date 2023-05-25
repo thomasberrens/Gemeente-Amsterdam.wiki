@@ -1,3 +1,6 @@
+## Daily standups/standdowns
+https://docs.google.com/document/d/1bj0T-QGxupQopTXZVdy4EwZihh783rVpBIlI-6KM3hI
+
 ## Tussendoorse team bespreking (17-05-2023)
 
 ### Reden bespreking: 
