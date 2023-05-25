@@ -27,6 +27,14 @@ L -- No  --> M(End of Game)
 M --> N(Switch to End Scene)
 ```
 
+## De score van de speler
+Om de speler te laten weten hoe goed/slecht de speler zijn keuzes waren besloten we om een score te geven aan iedere keuze die gemaakt kan worden, als de speler op een keuze klikt word de score aan zijn "current score" toegevoegd. Aan het einde van de game word de maximale haalbare score uitgerekend d.m.v een algoritme die ieder scenario & keuze afgaat.
+
+Dit is de code van dat algoritme:
+[algoritme](https://i.gyazo.com/73fcdef196f27aa09ab9743607ceedd3.png)
+[highestScoreFunction](https://i.gyazo.com/b9c5ac98d67518b94143548ea8a546f4.png)
+
+
 ## Keuzes van gebruikers opslaan.
 
 De klant had als feedback dat ze de keuzes die spelers hebben gemaakt wouden inzien, hierdoor concludeerden we de volgende dingen:
