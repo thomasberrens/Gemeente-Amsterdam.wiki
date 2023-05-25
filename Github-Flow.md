@@ -18,13 +18,14 @@ Dit is de repository voor het unity project.
 - Een branch wordt aangegeven als “feature/userStoryName{-extension}”. {-extension} is optioneel en de {, } moet worden weggehaald.
 - Als er aan een to-do van een user story gewerkt gaat worden wordt er een branch voor aangemaakt.
 - Branches worden gemerged met de master branch als de branch getest is & voldoet aan de code conventions voor de [Gemeente-Amsterdam-API](https://github.com/thomasberrens/Gemeente-Amsterdam/wiki/Code-Conventions#code-conventions-gemeente-amsterdam-api).
-- Branches worden gemerged via een pull-request, pull-requests worden door Thomas Berrens nagekeken & gemerged (ook als Thomas Berrens zelf aan de branch heeft gewerkt)
-- Kleine hotfixes mogen direct naar master worden gepushed, hotfixes zijn meestal weinig tot geen code aanpassingen.
+- Branches worden gemerged via een pull-request, pull-requests worden door Thomas Berrens nagekeken & gemerged (ook als Thomas Berrens zelf aan de branch heeft gewerkt aangezien Thomas de enige developer is met kennis van Java / Spring.)
+- Kleine hotfixes mogen direct naar master worden gepushed, hotfixes zijn meestal weinig tot geen code aanpassingen. Dit mag omdat de pull-requests worden gedaan door een enkele developer.
 
 ## GitFlow "Gemeente-Amsterdam-Website"
 
 - Een branch wordt aangegeven als “feature/userStoryName{-extension}”. {-extension} is optioneel en de {, } moet worden weggehaald.
 - Als er aan een to-do van een user story gewerkt gaat worden wordt er een branch voor aangemaakt.
 - Branches worden gemerged met de master branch als de branch getest is & voldoet aan de code conventions voor de [Gemeente-Amsterdam-Website](https://github.com/thomasberrens/Gemeente-Amsterdam/wiki/Code-Conventions#code-conventions-gemeente-amsterdam-website).
-- Branches worden gemerged via een pull-request, pull-requests worden door Thomas Berrens nagekeken & gemerged (ook als Thomas Berrens zelf aan de branch heeft gewerkt)
-- Kleine hotfixes mogen direct naar master worden gepushed, hotfixes zijn meestal weinig tot geen code aanpassingen.
+- Branches worden gemerged via een pull-request, pull-requests worden door Thomas Berrens nagekeken & gemerged (ook als Thomas Berrens zelf aan de branch heeft gewerkt aangezien Thomas de enige developer is met kennis van Vue / Typescript.)
+- Kleine hotfixes mogen direct naar master worden gepushed, hotfixes zijn meestal weinig tot geen code aanpassingen. Dit mag omdat de pull-requests worden gedaan door een enkele developer.
+
