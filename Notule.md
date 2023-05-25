@@ -26,7 +26,7 @@ We hebben prioriteiten opgesteld voor de scenarios die we willen implementeren, 
 Opgestelde deadline alles afhebben: 23/05/2023
 
 ### Terugblik 25/05/2023
-Artists zijn druk bezig met het samenvoegen van de scenarios & animaties, helaas is de deadline van alle scenarios af hebb****en & opleverbaar niet gehaald.
+Artists zijn druk bezig met het samenvoegen van de scenarios & animaties, helaas is de deadline van alle scenarios af hebben & opleverbaar niet gehaald.
 
 ## Klanten contact
 
@@ -66,9 +66,28 @@ Mail:
 
 Beste Vikaash,
 
-Vandaag heb ik te horen gekregen van mijn team genoten dat het een eis is dat de game speelbaar moet zijn op een website, klopt dit? Voor zover ik uit de presentatie had opgenomen was het een preferentie maar geen eis, de preferentie voor web was zodat het zo snel mogelijk is maar het zal hoogst waarschijnlijk even snel zijn als een game op de computer.
+Vandaag hadden wij (Team 2) een sprint review bij jullie, ik hoop dat de game tot nu toe goed bevalt! We hadden afgesproken dat wij een lijstje zouden sturen met onze huidige scenarios en dan de vraag aan u of u nog specifieke scenarios er in wilt hebben. Ook kunt u de game in de bijlage vinden, verder kunt u hier een gedetailleerd rapport vinden van een virus scanner: 
+https://www.virustotal.com/gui/file/1b5daa1bbc71e068cc26f0d0fcc85ffa0e000fa584c776003821c697298c5828?nocache=1 zodat u zeker weet dat u geen virus download (wel raad ik u aan om het natuurlijk ook met uw eigen virus scanner te testen).
 
-Ik hoop dat ik u voldoende heb geinformeerd over mijn vraag als u nog vragen aan mij heb hoor ik het graag!
+De scenarios die wij tot nu toe geimplementeerd hebben:
+Een scenario waar een medewerker de code van uw kluisje vraagt. (Social Engineering)
+
+Een scenario waar een medewerker een phishing mailtje krijgt. (Social Engineering)
+
+Een scenario waar de pin automaat niet meer werkt en is vervangen met een nep pin automaat om bankgegevens te stelen. (Social Engineering)
+
+De scenarios die bijna klaar zijn om geimplementeerd te worden:
+Een scenario waar een medewerker gebeld word door een scammer (Social Engineering)
+
+Een piggy backing scenario, een medewerker scant zijn pasje bij een poortje en loopt er doorheen vervolgens loopt iemand anders er snel achteraan zonder zijn/haar pasje te laten zien. (Social Engineering)
+
+Als u nog specifieke scenarios erbij wilt hoor ik het graag, ik had vernomen dat u specifiek richting datalekken wou gaan hiervoor heb ik een voorstel; De speler is gehacked en krijgt vervolgens een mailtje binnen met allemaal gegevens van medewerkers (email, voor en achternaam, telefoon nummer) vervolgens krijgt de speler een aantal opties om uit te kiezen zoals: meld bij security afdeling, klik mail weg etc etc.
+
+Om de game te spelen moet u het bestandje in de bijlage downloaden, dit is een .rar bestand. Vervolgens klikt u rechtermuisknop op het bestandje en klikt u op "Hier uitpakken". Dan ziet u een mapje verschijnen die heet "GemeenteAmsterdam", dubbelklik op het mapje (zodat u erin gaat) en vervolgens kunt u de game opstarten door "GemeenteAmsterdam.exe" te dubbelklikken. Let op dat dit alleen voor windows werkt, mocht u bijvoorbeeld Apple gebruiken dan hoor ik dat graag want dan moet ik een andere build opsturen.
+
+Verder had ik nog een vraag over analytics, uw collega gaf aan dat hij wou dat jullie de scores van de spelers kon bekijken. Is dat het enige wat u wilt? Of zou u ook nog meer vormen van analytics willen hebben binnen de game?
+
+Ik hoop dat ik met deze mail duidelijk bent over de scenarios die we hebben / gaan implementeren en over hoe u de game kan downloaden & spelen, mocht u nog vragen aan mij hebben hoor ik dat graag!
 
 Met vriendelijke groet,
 
@@ -76,16 +95,55 @@ Thomas Berrens
 
 Antwoord:
 
-Beste Vikaash,
+Goedendag Thomas,
 
-Vandaag heb ik te horen gekregen van mijn team genoten dat het een eis is dat de game speelbaar moet zijn op een website, klopt dit? Voor zover ik uit de presentatie had opgenomen was het een preferentie maar geen eis, de preferentie voor web was zodat het zo snel mogelijk is maar het zal hoogst waarschijnlijk even snel zijn als een game op de computer.
+ 
 
-Ik hoop dat ik u voldoende heb geinformeerd over mijn vraag als u nog vragen aan mij heb hoor ik het graag!
+Voor mij is het heel belangrijk dat er scenario’s in voorkomen die datalekken zijn. Voorbeelden hiervan zijn:
+
+-          Een laptop of smartphone met persoonsgegevens wordt gestolen of verloren.
+
+-          Een hacker breekt in op een systeem waar persoonsgegevens worden verwerkt.
+
+-          Persoonsgegevens worden per ongeluk naar de verkeerde ontvanger gestuurd via e-mail, post of fax.
+
+-          Een medewerker verliest of gooit vertrouwelijke documenten weg met persoonsgegevens erin zonder deze eerst te vernietigen.
+
+-          Een database met persoonsgegevens wordt per ongeluk openbaar gemaakt op internet.
+
+ 
+
+In deze situaties is sprake van een datalek omdat persoonsgegevens zijn blootgesteld aan onbevoegde personen of partijen, hetzij door onopzettelijk handelen, hetzij door een kwaadwillende aanval. In overeenstemming met de AVG en de meldplicht datalekken moet een organisatie in dergelijke gevallen het datalek melden bij de Autoriteit Persoonsgegevens en in sommige gevallen ook bij de betrokkenen van wie de persoonsgegevens zijn gelekt.
+
+ 
+
+Belangrijk voor mij is ook dat de reden waarom dit een datalek is ook duidelijk is voor de mensen die deze game spelen. En ook dat bij een datalek altijd zo snel mogelijk contact moet worden opgenomen met de Regiefunctionaris (AVG).
+
+ 
+
+Ik zal ook nog even je mail doorsturen naar mijn andere collega’s zodat zij kunnen aangeven welke scenario’s zij graag erin zien.
+
+ 
+
+Ik hoop je hiermee voldoende geïnformeerd te hebben en mocht iets onduidelijk zijn hoor ik het graag.
+
+ 
 
 Met vriendelijke groet,
 
-Thomas Berrens
+ 
 
+Vikaash (Wikz) Radhakishun
+
+Regiefunctionaris AVG
+
+Gezamenlijke Stadsdelen
+
+ 
+
+Gemeente Amsterdam
+
+M: (+31)  06 28 17 52 21
 
 ## Standup/Standdown
 
