@@ -264,3 +264,619 @@ Onze daily standups en standowns zijn te vinden via [deze](https://docs.google.c
 - We willen dat de game kan runnen via WebGL
 - We willen direct nadat de speler een keuze heeft gemaakt uitleggen waarom het een goede / slechte keuze is.
 - We willen verschillende usertests gaan doen zodat we kunnen kijken wat een gebruiker ervaart terwijl ze onze game spelen.
+
+
+## Daily standups/downs
+
+
+Daily Standup Notes
+
+Woensdag 22 Maart:
+
+DailyStandUp:
+Dean: Vandaag: Documentatie en trello, begin maken van cutscenes te laten zien in unity.
+Thomas: Github opgezet en trello, systeem voor de dialog boxes beginnen. 
+Jason: Documentatie en de start screen beginnen.
+Kimberly: Moodboard en style guide. Schetsen beginnen.
+Defne: Vandaag: Moodboard en style guide. Schetsen beginnen.
+Ydnas: Vandaag: Moodboard en style guide. Schetsen beginnen
+Danielle: -
+
+DailyStandDown:
+Dean: Concept afgemaakt, cutscene manager, trello taken.
+Thomas: Github opgezet, trello opgezet, user stories gemaakt, jason pull rq, dialog systeem gemaakt. Multichoice system.
+Jason: Code conventions gedaan, working as team gedaan, definition of done, scene switcher.
+Kimberly: Moodboard en styleboard af, en verde met character schetsen. 
+Defne: Moodboard en styleboard af, morgen verder met character schetsen.
+Ydnas: Moodboard en styleboard af, en verde met character schetsen. 
+Danielle: - 
+
+Donderdag 23 Maart:
+
+DailyStandUp:
+Dean: Cutscene manager afmaken, nieuwe task oppakken.
+Thomas: Multi choice manager maken,
+Jason: Begonnen met de UI start scherm.
+Kimberly: Character schetsen afmaken, task aanmaken
+Defne: Character schetsen afmaken, task aanmaken 
+Ydnas: Character schetsen afmaken, task aanmaken
+Danielle: Character schetsen afmaken, task aanmaken
+
+
+DailyStandDown:
+Dean: de video managers afgemaakt voor de shortcuts.
+Thomas: de multiple choice manager afgemaakt.
+Jason: Bezig met de UI meeste functies al gemaakt.
+Kimberly: 5 characters schetsen gemaakt.
+Defne: 5 character schetsen gemaakt 
+Ydnas: 5 characters afgemaakt. 
+Danielle: 5 characters afgemaakt.
+
+Vrijdag 24 maart 
+
+DailyStandUp:
+Dean: Documentatie werken
+Thomas: Multichoice manager afmaken (UI), documentatie werken.
+Jason: Documentatie, CGI feedback verwerken.
+Ydnas: Thumbnails afmaken voor de omgeving, UI schetsen.
+Defne: Thumbnails afmaken voor de omgeving, UI schetsen.
+Kimberly: Thumbnails afmaken voor de omgeving, UI schetsen.
+Danielle: Thumbnails afmaken voor de omgeving, UI schetsen.
+
+DailyStandDown:
+Dean: Documentatie uitgewerkt.
+Thomas: Code conventies uitgebreid (documentatie), UI gefixed.
+Jason: documentatie uitgewerkt.
+Ydans: 1/5 thumbnails, trello tasks 
+Defne: 4/5 thumbnail opgeleverd, laatste ook opgeleverd vandaag.
+Kimberly: 3/5 thumbnails opgeleverd.
+Danielle: 4/5 thumbnails opgeleverd.
+
+Dinsdag 28 Maart
+
+DailyStandUp:
+Dean: Documentatie.
+Thomas: Documentatie.
+Jason: Documentatie.
+Ydnas: Mockup, character design
+Defne: Mockup, character design
+Kimberly: Mockup, character design
+Danielle: Mockup, character design
+DailyStandDown:
+Developers: Documentatie afgemaakt.
+Artists: Gewerkt aan mockup en character designs.
+
+Woensdag 29 Maart
+
+DailyStandUp:
+Dean: Werken aan documentatie, nieuwe taak oppakken (score system)
+Thomas: Werken aan documentatie van de game.
+Jason: Menu functions, documentatie.
+Ydnas: Characters uitwerken, one page beginnen.
+Defne: Mechanic sheet maken, one page.
+Kimberly: One page, characters uitwerken.
+Danielle: One page design, character uitwerken.
+
+DailyStandDown:
+Dean: Documentatie. PR aangemaakt en gepushed.
+Thomas: Documentatie.
+Jason: Documentatie. Code reviews.
+Ydnas: Geen karakters af, wel een design. Afspraken maken binnen art team.
+Defne: begonnen aan one page.
+Kimberly: vormgeving van de one page af, Afspraken maken binnen art team.
+Danielle: one page design af, character uitgewerkt, persona afwachten.
+
+Donderdag 30 Maart 
+
+DailyStandUp:
+Dean: Score system beginnen.
+Thomas: Support bieden aan mede developers.
+Jason: Setting screen af, pauze screen vandaag aan werken.
+Ydnas: Character begonnen vandaag af, contact opzoeken met de klant, keuzeproces.
+Defne: One Page vandaag af, mechanic sheet bezig, persona.
+Kimberly: Core mechanic sheet vandaag af, one page wat puntjes aanvullen, mechanic sheet verder werken, keuze proces.
+Danielle: One page design af, mechanic sheet verder afmaken, keuzeprocess, persona bijna af.
+
+DailyStandDown:
+Dean: Score system afgemaakt.
+Thomas: Jason geholpen met UI van pauze screen, dean geholpen met score systeem.
+Jason: Pauze screen afgemaakt en pq aangemaakt.
+Ydnas: Contact met klant gehad, characters afgemaakt.
+Defne: One page vandaag afgemaakt, mechanics sheets en persona.
+Kimberly: Core mechanics sheet af, mechanics sheet bijna af.
+Danielle: Mechanics sheet, keuze process en persona bijna af.
+
+Vrijdag 31 Maart
+
+DailyStandUp:
+Dean: Score system, documentatie.
+Thomas: Scene voorbereiden om scenario te implementeren
+Jason: Pauze scherm maken, documentatie.
+Ydnas: Character af (big boss), vandaag mockup afmaken.
+Defne: Character af, mechanic sheet afmaken, github fixen.
+Kimberly: Character uitwerken vandaag, en verder met keuzeproces, debriefing.
+Danielle: keuzeproces afmaken, environment close up van de mail.
+
+DailyStandDown:
+Dean: score system uitgewerkt. Aanpassingen zijn nog nodig.
+Thomas: Deel van de scene afgemaakt en gewerkt aan documentatie
+Jason: Pauze scherm gemaakt, bijna af.
+Ydnas: Mockup uitgewerkt, trello taken.
+Defne: mechanic sheet uitgewerkt, nu bezig met 1 van de karakters.
+Kimberly: character uitgewerkt, keuzeproces uitgewerkt.
+Danielle: keuzeproces uitgewerkt, bezig met close up voor de demo.
+
+Maandag 3 April
+
+DailyStandUp:
+Dean: Verder met de score-system en die een beetje op pimpen, verder denk ik ook nog even in de documentatie verder te kijken om dingen aan te vullen.
+Jason: menu ui’s verder en documentatie.
+Thomas: video player feature in mijn branch mergen zodat ik cutscenes / interactable scenario's kan toevoegen.
+Ydnas: vandaag aan wat UI werken en de menu scherm.
+Kimberly: achtergrond maken voor de 1e scene van het spel die we gaan presenteren. 
+Defne: verder met de karakters uitwerken.
+Danielle: -
+
+	DailyStandDown:
+Dean: Score system bijna af paar kleine tweeks nog aan bij kaarten. 
+Thomas: video player feature ge merged en interactable scenario’s toegevoegd. 
+Jason: UI bijna afgemaakt en de documentatie afgewerkt.
+Ydnas: Nog bezig met de ui en menu scherm.
+Defne: Karakters uitgewerkt.
+Kimberly: Achtergrond afgemaakt.
+Danielle: -
+
+Dinsdag 4 April
+
+DailyStandUp:
+Dean: Vandaag score-system afmaken afhankelijk van de PR feedback die gegeven is gisteren.
+Jason:  UI van de pauze scherm implementeren en de environment implementeren voor de eerste cutscene.
+Ydnas: Vandaag de Menu scherm afmaken daarna verder met individueel werk zoals de One Page en werken aan het begin van de persona, contact zoeken met Gemeente Amsterdam daarvoor.
+Defne: Vandaag gemaakte personages in GitHub zetten, aan individueel werken zoals One Page en Persona. Daarna tekst animatie maken voor de eerste cutscene.  
+Thomas: Een technisch design maken voor het opbouwen van interactable scenes d.m.v scriptable objects / JSON.
+DailyStandDown:
+
+Dean: PR van score systeem geimplementeerd
+Jason:  UI en environment implementatie afgekregen
+Ydnas: Menu scherm afgemaakt en veel gewerkt aan individueel werk.
+Defne: Personages opgeleverd en veel van de tekst animatie afgemaakt.
+Thomas: technisch design afgemaakt voor het opbouwen van interactable scenes d.m.v scriptable objects / JSON.
+
+Woensdag 5 April
+
+DailyStandUp:
+Dean: Score system implementeren voor de eind scene.
+Jason: UI afmaken en art implementeren, presentatie.
+Thomas: Support bieden aan mede developers (laptop dood)
+Ydnas: buttons toevoegen aan de beginscherm. Interactie bubble. 
+Defne: Animatie gemaakt (cutscene), one page, keuzeprocess.
+Kimberly: Persona.
+Danielle: UI van de instellingen. 
+DailyStandDown:
+Dean: Score System afgemaakt.
+Thomas: Support geboden aan mede developers
+Jason: Ui afgemaakt en art geimplementeerd, en de presentatie gemaakt.
+Ydnas: Buttons klaar voor het begin scherm.
+Defne: animatie af, one page af, keuzeprocess af.
+Kimberly: persona afgerond.
+Danielle: UI afgerond.
+
+
+Dinsdag 11 April 
+DailyStandUp:
+Dean: Scenario toevoegen via de scriptable objects.
+Thomas: Maken dat scenarios via scriptable objects gemaakt kunnen worden, technisch design bijwerken.
+Ydnas: schetsen voor de volgende scenario’s
+Jason: examen nederlands.
+DailyStandDown:
+Dean: Nieuwe scenario toegevoegd.
+Thomas: Prototype gemaakt van de scenarios via scriptable objects en documentatie bijgewerkt.
+Jason: examen nederlands.
+Ydnas: Bezig met de schetsen voor de environment. 
+Defne: animatie af, one page af, keuzeprocess af.
+Kimberly: persona afgerond.
+Danielle: UI afgerond.
+
+
+Woensdag 12 April
+DailyStandUp:
+Dean: Visueel sheet, Scenario oppakken, documentatie.
+Thomas: Verder met building new scene with scriptable objects.
+Jason: Visueel sheet, gesprek met artist over UI, documentatie, github.
+Ydnas: Schetsen environment, virus scanner schetsen, trello toevoegen.
+Danielle: Environment schetsen afmaken van de pinautomaat, en de kantine.
+Defne: Characters maken voor de scenario's. 
+Kimberly: Schetsen voor de kluisjes.
+
+DailyStandDown:
+Dean: 2 visueel sheets gemaakt.
+Thomas: Gemaakt dat choices een followup scenario kunnen hebben
+Jason: visueel sheet en documentatie en trello.
+Ydnas: Schetsen voor de virus en trello
+Danielle: 
+Defne: 1 character afgemaakt
+Kimberly: schetsen voor de kluisjes (scenario)
+
+Donderdag 13 April
+
+DailyStandUp:
+Dean: Documentatie, scenario taak oppakken.
+Thomas: Support bieden aan mede developers.
+Jason: audio manager maken.
+Ydnas: Verder aan de virus schetsen, bespreken met artiest over art, trello.
+Danielle: 
+Defne: bezig met 2de karakter. 
+Kimberly: schetsen van de kluisjes afhebben.
+
+DailyStandDown:
+Danielle: Aan de kantine omgeving gewerkt.
+Defne: character van vrouwelijke medewerker zo goed als af.
+Kimberly: kluisjes achtergrond afgerond
+Ydnas: 1 virus scherm gemaakt, bezig met de 2de.
+Dean: scenario
+Jason: audio manager
+Thomas: Jason & dean geholpen
+
+
+
+
+
+Vrijdag 14 April 
+
+DailyStandUp:
+Dean: Scenario 
+Thomas: Verder met building new scene with scriptable objects.
+Jason: Audio manager
+Danielle: Kantine afmaken, pinautomaat aanwijzing voor foute keuze toevoegen.
+Defne: 3e character beginnen
+Kimberly:
+Ydnas: Virus schermen afmaken
+
+Maandag 17 april
+DailyStandUp:
+Dean: Scenario implement
+Thomas: Scriptable objects PR ready.
+Jason: AudioManager
+Ydnas: Bezig met scenario art
+Kimberly: Bezig met scenario art
+Danielle: Bezig met scenario art
+Defne: Bezig met scenario art
+
+
+
+Dinsdag 18 April
+Dean: Begonnen met scenario implementeren.
+DailyStandUp:
+Thomas: Bij alle code een uitleg schrijven zodat het duidelijk is wat alles doet.
+Jason: Begonnen met AudioManager.
+Ydnas: Bezig met scenario art.
+Kimberly: Bezig met scenario art.
+Danielle: Bezig met scenario art.
+Defne: Bezig met scenario art.
+
+DailyStandDown:
+Dean: Zoveel mogelijk geïmplementeerd maar nog niet alle art was er.
+Thomas: Code summaries afgemaakt en pullrequest afgemaakt.
+Jason: AudioManager code geimplementeerd maar nog link errors door scenestructuur.
+Ydnas: Scenario art afgemaakt.
+Kimberly: Scenario art afgemaakt.
+Danielle: Scenario art afgemaakt.
+Defne: Scenario art afgemaakt.
+
+Woensdag 19 April
+DailyStandUp:
+Dean: Aan documentatie gaan werken.
+Thomas: Documentatie van de WIKI, Technisch ontwerp, functioneel ontwerp.
+Jason: - (therapie).
+Ydnas: Poortjes scenario, mockup.
+Kimberly: Virus scanner scherm.
+Danielle: Credits UI screen maken.
+Defne: Mockup maken, characters maken.
+
+Donderdag 20 April
+DailyStandUp:
+Dean: scenario implementeren, code checken,documentatie.
+Thomas: leen laptop ready maken, code fixen, documentatie fixen.
+Jason: Git issues fixen, documentatie.
+Ydnas: Poortjes cutscene.
+Kimberly: Virus scherm, en een pop up scherm maken.
+Danielle: Environment voor de pinautomaat, en de credits. 
+Defne: karakters afmaken.
+
+DailyStandDown:
+Dean: Documentatie bij gewerkt, en scriptable objects aangemaakt maar nog niet af want de art is nog niet compleet.
+Thomas: Sprint refinement doc bijegwerkt, functioneel ontwerp bewerkt.
+Jason: audio manager afgemaakt, git issue gefixed, credits scene geïmplementeerd.
+Ydnas: 2 schetsen gemaakt voor verschillende perspectief.
+Kimberly: Pop up scherm voor virus scanner, en animatie voor de virus scanner.
+Danielle: Credits verbeterd 
+Defne: - 
+
+Donderdag 21 April
+DailyStandDown:
+Dean: transition maken voor het switchen van scenario’s.
+Thomas: visueel sheets maken, scenario UI responsive maken.
+Jason: optimize van naming, UI scaling fixen, credits scene art opnieuw implementeren 
+Ydnas: Poortjes uitwerken.
+Kimberly: Achtergrond voor de scenario bellen.
+Danielle: referenties voor de lobby background.
+Defne:.
+
+DailyStandDown:
+Dean: transities gemaakt voor na de scenario’s en dialoog.
+Thomas: trello workflow geupdate/nieuwe feature, fix voor de image overlap, interactable scenario’s UI meer responsief gemaakt.
+Jason: naming aangepast, credits scene aangepast.
+Ydnas: line art gemaakt, af voor volgende week maandag.
+Kimberly: bel scenario aan gewerkt en af voor maandag.
+Danielle: de lobby afgemaakt.
+Defne:
+
+Maandag 24 April
+DailyStandUp:
+Dean: transities pushen, documentatie, kijken of het unity project goed werkt.
+Thomas: visueel sheet maken, documentatie. Cutscenes implementeren.
+Jason: Documentatie, helpen.
+Ydnas: Line art poortjes af, kleuren nog toevoegen.
+Kimberly: Achtergrond klaar bellen, close up maken telefoon.
+Danielle: klaar met lobby, voorbereiden voor de presentatie.
+Defne: vandaag 3 animaties afmaken.
+
+DailyStandDown:
+	Dean: Transitions ge pushed en af, thomas geholpen met scaling en UI. 
+	Thomas: Visueel sheet afgemaakt, kluisjes scenario geimplementeerd.
+	Jason: Geholpen aan een feature sheet thomas, Daily Stand Up clean up, documentatie
+	Ydnas: Poortjes background afgerond.
+	Kimberly: Achtergrond afgemaakt van bellen, animatie voor de cutscene                        bellen
+	Danielle: -
+	Defne: 1 animatie af en nu bezig met de 2de van de 2.
+
+Woensdag 25 April
+DailyStandUp:
+Dean: Scenarios implementeren.
+Thomas: Scenarios implementeren , UI responsive maken, Cutscene gemaakt, demo film maken.
+Jason: Documenatie
+Ydnas: Poortjes animatie begonnen.
+Kimberly: Animatie voor bellen cutscene afgemaakt.
+Defne: Baas, kantine en kluisjes animatie opgeleverd.
+Danielle: Begonnen met presentatie.
+DailyStandDown:
+	Dean: Meerdere scenario's geïmplementeerd.
+	Thomas: Bugfixes, samen met Dean scenario’s geimplementeerd, demo af, en ui fixes.
+	Jason: Hele documentatie sprint review klaar gemaakt
+	Ydnas: Aan poortjes animatie gewerkt.
+	Kimberly: Achtergrond afgemaakt van bellen, animatie voor de cutscene                        bellen
+	Danielle: -
+	Defne: 1 animatie af en nu bezig met de 2de van de 2.
+
+Woensdag 26 April
+DailyStandUp:
+	Dean: Project ready maken.
+	Thomas: Easing fixen van de transitie.
+	Jason: Presentatie afmaken.
+	Ydnas: Presentatie afmaken.
+	Kimberly: Presentatie afmaken.
+	Defne: Presentatie afmaken.
+	Danielle: Presentatie afmaken.
+DailyStandDown:
+	Team: Presentatie gedaan, feedback opgeschreven en sprint refinement, team reflectie.
+	
+Maandag 8 mei 
+DailyStandUp:
+Dean: Build maken voor WEBGL
+Thomas: In vakantie hele website, api gemaakt, nu verder.
+Jason: Sound effects en sprintplanning gemaakt.
+Ydnas: Data lek scenario.
+Kimberly: Bel scenario scene. 
+Defne: Piggy bagging character, animeren.
+Danielle: 2D particles/ textures. 
+	DailyStandDown:
+	Dean: WebGL build af
+	Thomas: WebGL build begonnen te implementeren met website.
+	Jason: Verder met audio, button klik.
+	Ydnas: aan Data lek scenario gewerkt.
+	Kimberly: aan bel scenario scene gewerkt. 
+	Danielle: Piggy bagging character, animeren.
+	Defne: 2D particles/ textures af.
+
+Dinsdag 9 mei
+DailyStandUp:
+Dean: Particles toevoegen
+Thomas: Zorgen dat webgl functioneel werkt met de website.
+Jason: Audio 
+Kimberly: Bel scenario scene. 
+Ydnas: Data lek scenario
+Defne: Piggy bagging character, animeren.
+Danielle: smoke particle texture maken.
+DailyStandDown:
+	Dean: WebGL build af
+	Thomas: Verder met website en sprint planning. 
+	Jason: Verder met audio, button klik, ui bugfix.
+	Ydnas: Aan datalek scenario gewerkt
+	Kimberly: gewerkt aan bel scenario scene. 
+	Danielle: .
+	Defne: 2D particles/ textures af.
+
+Woensdag 10 mei
+DailyStandUp:
+Dean: De game opmaak levendiger maken
+Thomas: Alle webservers opzetten voor de game en voor de website
+Jason: Audio
+Kimberly: Bel scenario scene. 
+Ydnas: Data lek scenario
+Defne: Piggy bagging character, animeren.
+Danielle: smoke particle texture maken
+DailyStandDown:
+	Dean: Particles begonnen te maken
+	Thomas: Alle webservers werkend en website gehost
+	Jason: Klaar met alle button sounds en video skip button weggehaald.
+	Ydnas: Aan datalek scenario gewerkt
+	Kimberly: Begonnen met bel scenario scene. 
+	Danielle: .
+	Defne: 2D particles/ textures af.
+
+
+Donderdag 11 mei
+DailyStandUp:
+Dean: Documentatie en feature sheet.
+Thomas: WebGL build fixen om support te bieden met unity web requests
+En documentatie uitbreiden.
+Jason: Trello, documentatie, feature sheet, dialoog audio maken, thomas helpen
+Kimberly: Animeren van de bel scenario.
+Ydnas: Data lek environment.
+Defne: characters animeren.
+Danielle: Animaties voor poortjes afmaken.
+DailyStandDown:
+	Dean: Aan de wiki gewerkt en feature sheet af.
+	Thomas: API configuratie binnen de game minder hardcoded gemaakt, video skip feature weg, documentatie en webGL gewerkt.
+	Jason: Aan audio gewerkt, documentatie, feature sheet af en api niet meer hardcoded en video skip button weggehaald samen met thomas
+	Ydnas: Data lek environment.
+	Kimberly: Animeren van de bel scenario.
+	Danielle: Animaties voor poortjes afmaken.
+	Defne: characters animeren.
+
+Vrijdag 12 mei 
+DailyStandUp:
+Dean: Documentatie en feature sheets.
+Thomas: Werken aan documentatie
+Jason: Trello, bugfixes voor audio.
+Kimberly: Animeren van de bel scenario.
+Ydnas: Data lek environment.
+Defne: characters animeren.
+Danielle: Animaties voor poortjes afmaken.
+
+DailyStandDown:
+	Dean: Aan documentatie gewerkt feature sheet.
+	Thomas: Gewerkt aan verschillende documentatie
+	Jason: Visual sheet opnieuw gedaan door removed feature, trello erg bijgewerkt.
+	Ydnas: Data lek environment af
+	Kimberly: 2 animaties voor bellen af en in github
+	Danielle: Animaties van poortjes af.
+	Defne: characters animeren.
+
+
+	Maandag 15 mei
+DailyStandUp:
+Dean: Documentatie en feature sheets.
+Thomas: Gitflow documentatie bijwerken met Jason.
+Jason: Gitflow documentatie bijwerken met Thomas.
+Kimberly: Begonnen aan het uit elkaar halen van de characters, zodat ik ze efficiënt kan animeren  en Defne heeft me uitleg gegeven over duik.
+Ydnas: Environment aangepast voor Danielle.
+Defne: character animaties.
+Danielle: Animaties voor poortjes afmaken.
+DailyStandDown:
+	Dean: Nodige documentatie bijgewerkt en feature sheets gemaakt
+	Thomas: Gitflow bijgewerkt
+	Jason: Gitflow bijgewerkt
+	Ydnas: Environment aangepast
+	Kimberly: Begonnen met animeren van characters
+	Danielle: Poortjes animatie afgemaakt
+	Defne: Ver gekomen met riggen van characters
+
+Dinsdag 16 mei 
+DailyStandUp:
+Dean: Werken aan documentatie, feature sheets
+Thomas: Nieuwe webgl build maken & bundlen met de website en jason uitleggen over dialogue controller
+Jason: Talking sound voor scenario’s toegevoegd.
+Kimberly: Animeren van de bel scenario.
+Ydnas: Data lek environment.
+Defne: characters animeren.
+Danielle: Animaties dat de computer gestolen wordt.
+DailyStandDown:
+Dean: Feature sheet gemaakt en in de README gezet.
+Thomas: WebGL build afgemaakt, website voor de game gemaakt en API communicatie gedocumenteerd.
+Jason: Talking sounds testen maar misschien removen we het na testen.
+Kimberly: Nog bezig met animeren.
+Ydnas: Data lek environment af.
+Defne: Character animaties bijna af maar moeten nog worden afgemaakt.
+Danielle: Animatie afgemaakt
+
+Woensdag 17 mei
+DailyStandUp:
+Dean: Usertesten documenteren. Implementeren. Virus eindScene implementeren.
+Thomas: talking sounds testen, visual sheets maken. Scenario’s documenteren.
+Jason: Feature sheet maken, en talking sounds testen. Scenario’s documenteren.
+Kimberly: Characters animeren.
+Ydnas: 
+Defne: Animaties afmaken, baas animaties, kluisjes animaties.
+Danielle: 
+DailyStandDown:
+Dean: 2 UserTest gesprekken gedaan, Nieuwe UI geïmplementeerd, feature sheets in github.
+Thomas: Na iedere keuze zie je uitleg, problemen met leen laptop krijgen.
+Jason: Bug fixes, documentatie, visual sheets, talking sounds gaan anders gedaan worden.
+Kimberly: Animaties afgekregen van de kassa medewerken, nu bezig met achterkant van piggy bagging.
+Ydnas: Environment naar danielle gestuurd, data lek tekst afgemaakt, met defne crash course geleerd. UI veranderd.
+Defne: animaties/rigs characters af 3. 
+Danielle: Laptop animatie gemaakt, moet nog opnieuw gemaakt worden.
+
+	Maandag 22 mei
+DailyStandUp:
+Dean: visual sheets afmaken, Implementeren, UserTesting.
+Thomas: game en website volledig klaarmaken voor delivery
+Jason: documentatie na kijken, alles recht trekken wat documentatie betreft.
+Kimberly: scherm voor de bel scenario. 
+Ydnas: Dialoog data af, poortjes afmaken.
+Defne: Character afmaken, animatie character maken
+Danielle: dialoog bel scene.
+DailyStandDown:
+Dean: Visual sheets afgemaakt, usertesting afgemaakt.
+Thomas: game & website klaargemaakt voor delivery
+Jason: documentatie gewerkt (definition of done, trello)
+Kimberly: Scherm animatie af.
+Ydnas: Dialoog af poortjes.
+Defne: Character af, en 2 de rigs af.
+Danielle: Dialoog gedeelte af bel scenario. 
+
+Dinsdag 23 mei
+DailyStandUp:
+Dean: Pull requests gecheckt, begonnen implementaties bel scenario.
+Thomas: Documentatie maken voor opleveren
+Jason: X
+Kimberly: X
+Ydnas: Begonnen met dialoog.
+Defne: Character gerigged, 2 character animaties, en in poortjes animatie gezet.
+Danielle: Alleen werk gepushed.
+DailyStandDown:
+Dean: Geen art voor bel scenario dus nog niet af.
+Thomas: Documentatie grotendeels afgekregen & video tutorial gemaakt
+Jason: X
+Kimberly: X
+Ydnas: Dialoog afgemaakt.
+Defne: X
+Danielle: Werk gepushed.
+
+Woensdag 24 mei
+DailyStandUp:
+Dean: Documentatie.
+Thomas: Handleiding maken voor de game, documentatie.
+Jason: Documentatie.
+Kimberly: Bel scenario afmaken.
+Ydnas: dialoog follow up piggy bagging scenario. Pipeline document.
+Defne: poortjes animaties in elkaar zetten, kassa aanpassingen tekst.
+Danielle: Log in UI, presentatie.
+DailyStandDown:
+Dean: User Testing feedback geïmplementeerd, documentatie user testing aangepast.
+Thomas: Handleiding voor de game af, en dat gedocumenteerd.
+Jason: Pull request, trello organiseren, user testing documentatie aangepast, audio slider gefixt.
+Kimberly: Bel scenario af.
+Ydnas: Dialoog af poortjes, Animaties, scenes toevoegen poortjes scenario.
+Defne: Poortjes animaties af, kassa aanpassingen af.
+Danielle: Presentatie gewerkt, UI log in af.
+
+Donderdag 25 mei
+DailyStandUp:
+Dean: Scenario’s implementeren, documentatie.
+Thomas: login feedback voor de website, log in scene implementeren, linkjes aanpassen releases maken.
+Jason: Presentatie nakijken en dingen toevoegen, documentatie editen, pull request, code base commenten.
+Kimberly: data lek bij elkaar toevoegen.
+Ydnas: poortjes samenvoegen. En dialoog maken 
+Defne: helpende hand.
+Danielle: Presentatie, pipeline.
+DailyStandDown:
+Dean: 3 scenarios geimplementeerd, usertesting video's geupload, bugfixes.
+Thomas: Login feedback voor website & game afgemaakt, dean & jason geholpen.
+Jason: Trello bijgewerkt, pull request, documentatie, scene fixes, powerpoint.
+Kimberly: bel scenario aangepast en de dialoog en computer animatie bij elkaar gezet als 1 scene
+Ydnas: Vandaag de poortjes scenario in elkaar gezet, corrupted UI opnieuw.
+Defne: ydnas en kimberley geholpen met kleine dingen met de animaties/grootte van bestanden
+Danielle: presentatie afgerond en aan de pipeline gewerkt
+
