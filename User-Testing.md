@@ -1,5 +1,7 @@
 ## Faye den Hartog (Artist)
 
+De usertest video 1 is [hier](https://youtu.be/CEh0p06SCeg) terug te vinden.
+
 User Interface: 
 Beetje saaie UI,  er had wat meer mee gedaan kunnen worden.
 Er is een spelfout in een van de scenario's. Bij de mail scenario staat er geachtige maar dat moet geachte.
@@ -22,6 +24,8 @@ Replay button voor cutscenes om het opnieuw af te spelen.
 
 ## Bob Hoogenboom (Developer)
 
+De usertest video 2 is [hier](https://youtu.be/epwVAYhMoCs) terug te vinden.
+
 User Interface: 
 Veel verschillende groottes van fonts zorg dat dit wel hetzelfde is over de hele UI soms leidde het een beetje af of was het net iet gecentreerd.
 
@@ -40,6 +44,8 @@ Ook zoals ik al zei bij de user interface is er veel verschillende (groottes) qu
 De klik audio mag wel ietsje zachter.
 
 ## Nacef el Ajami (Artist)
+
+De usertest video 2 is [hier](https://youtu.be/7MT4sgYH7Wc) terug te vinden.
 
 User Interface: 
 De UI is duidelijk en ik kan me goed overal in navigeren.
