@@ -1,3 +1,26 @@
+## Tussendoorse team bespreking (17-05-2023)
+
+### Reden bespreking: 
+
+Er waren klachten vanuit de developers dat het opleveren van de art heel lang duurt, via deze bespreking wouden we duidelijkheid scheppen over hoelang bepaalde scenarios nog zouden duren voordat het opgeleverd kan worden.
+
+### Notules:
+
+Artists hadden onduidelijkheden over hoe de piggy backing scenario in elkaar moest zitten, dit is nu opgehelderd.
+
+Defne maakt de character animaties voor iedere scenario.
+
+Danielle doet het animeren van de poortjes (piggy backing scenario).
+Danielle doet het animeren van het datalek scenario.
+
+Ydnas maakt environment van het datalek scenario.
+
+We hebben prioriteiten opgesteld voor de scenarios die we willen implementeren, de prioriteiten zijn als volgt:
+
+1. Datalek scenario (aangezien dit een wens van de klant is)
+2. Piggy backing scenario
+3. Phishing bel scenario
+
 ## Standup/Standdown
 
 Onze daily standups en standowns zijn te vinden via [deze](https://docs.google.com/document/d/1bj0T-QGxupQopTXZVdy4EwZihh783rVpBIlI-6KM3hI/edit?usp=sharing) link.
