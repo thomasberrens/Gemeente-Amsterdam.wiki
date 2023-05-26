@@ -1,3 +1,6 @@
+### Unity
+We maken gebruik van unity versie: 2022.2.6f1
+
 ### Asset name conventions
 - Characters worden aangegeven met de prefix: CH_{naam}.
 - Prefabs worden aangegeven met de prefix: P_{naam}.
