@@ -267,3 +267,14 @@ Onze daily standups en standowns zijn te vinden via [deze](https://docs.google.c
 - We willen dat de game kan runnen via WebGL
 - We willen direct nadat de speler een keuze heeft gemaakt uitleggen waarom het een goede / slechte keuze is.
 - We willen verschillende usertests gaan doen zodat we kunnen kijken wat een gebruiker ervaart terwijl ze onze game spelen.
+
+# Notule eind presentatie
+
+Feedback:
+* Klant vroeg of het mogelijk is om een grafiek te zien van het gemiddelde van alle spelers die de game gespeeld hebben.
+* Klant vroeg of het mogelijk is om een export te kunnen maken van de spelers zijn data.
+
+Voorderest was de klant enorm tevreden met het eind product en de website.
+
+Mochten we een volgende sprint krijgen zullen we deze feedback implementeren.
+
