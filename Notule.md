@@ -217,6 +217,12 @@ Onze daily standups en standowns zijn te vinden via [deze](https://docs.google.c
 - De klant wilt dat de game op web gespeeld kan worden.
 - De klant vroeg of we het mogelijk kunnen maken dat zij de keuzes van de spelers kunnen terug zien.
 
+## Sprint 3 (eind sprint)
+- Klant was enorm enthousiast over de website en de game (en hoe het samen werkt met elkaar).
+- Klant vroeg of het mogelijk is om een export te maken van alle spelers zijn data.
+- Klant vroeg of het mogelijk is om een grafiek te zien van de gemiddelde score per keuze van alle spelers zodat ze kunnen zien waar spelers moeite mee hebben.
+- Klant vond dat we alle benodigdheden hebben gehaald.
+
 # Sprint Planning
 ## Sprint 1 (21/03/2023) 
 - Bedenken en uitwerken concept.
